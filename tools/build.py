@@ -388,11 +388,15 @@ def home(lang):
     # 01
     feat_idx = 2  # posición (1-indexada) de la oferta destacada: Inmersión cultural
     feat_h, feat_p = t["offers"][feat_idx-1]
+    feat_h_mq = (f"_{e(feat_h)}" * 6) + "_"
+    feat_p_mq = (f"_{e(feat_p)}" * 4) + "_"
     offer_feat = f'''<div class="offer-feat reveal">
 <div class="offer-feat-ticker" aria-hidden="true"><span>{(e(t["imm_ticker"])*6)}</span></div>
 <span class="feat-badge">{ICON["wave"]} {e(t["offer_featured"])}</span>
-<h3>{e(feat_h)}</h3>
-<p>{e(feat_p)}</p>
+<h3 class="vh">{e(feat_h)}</h3>
+<div class="offer-feat-line offer-feat-line--h" aria-hidden="true"><span>{feat_h_mq}</span></div>
+<p class="vh">{e(feat_p)}</p>
+<div class="offer-feat-line offer-feat-line--p" aria-hidden="true"><span>{feat_p_mq}</span></div>
 <a class="btn" href="{INMERSION_PATH[lang]}">{e(INMERSION[lang]["more"])} {ICON["arrow"]}</a>
 </div>'''
     offers = "".join(

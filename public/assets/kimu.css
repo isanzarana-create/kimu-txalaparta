@@ -91,8 +91,10 @@ main{display:block}
   margin:0 calc(-1 * clamp(22px,3.4vw,44px));padding:7px 0}
 .offer-feat-ticker span{display:inline-block;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;
   animation:tick 24s linear infinite}
-.offer-feat h3{font-family:var(--sans);font-weight:600;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.02em;line-height:1.02;margin:0}
-.offer-feat p{margin:0;max-width:64ch;font-size:14.5px;line-height:1.5;opacity:.85}
+.offer-feat-line{overflow:hidden;white-space:nowrap}
+.offer-feat-line span{display:inline-block;font-family:var(--sans)}
+.offer-feat-line--h span{font-weight:600;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.02em;line-height:1.02;animation:tick 30s linear infinite}
+.offer-feat-line--p span{font-size:clamp(14px,1.6vw,18px);letter-spacing:-.01em;opacity:.8;animation:tick 46s linear infinite}
 .offer-feat .btn{align-self:start;background:var(--paper);color:var(--ink);border-color:var(--paper);margin-top:6px}
 .offer-feat .btn:hover{background:var(--wood);color:var(--paper);border-color:var(--wood)}
 
