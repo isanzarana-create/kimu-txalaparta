@@ -6,7 +6,7 @@
 
 :root{
   --bg:#D8D4CD; --ink:#0B0B0B; --paper:#EFECE6; --line:rgba(11,11,11,.22);
-  --wood:#8C5A2E; --cols:9; --row:116px;
+  --wood:#8C5A2E; --wood-dark:#3F2A17; --cols:9; --row:116px;
   --mono:"Plex",ui-monospace,SFMono-Regular,Menlo,monospace;
   --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --pad:clamp(14px,2.2vw,28px);
@@ -85,15 +85,12 @@ main{display:block}
 .feat-badge svg{width:13px;height:13px}
 
 /* ── Oferta destacada (Inmersión cultural) ────────── */
-.offer-feat{background:var(--wood);color:var(--paper);border:1px solid var(--ink);
-  padding:clamp(22px,3.4vw,44px);margin-top:clamp(36px,5vw,64px);display:grid;gap:14px;position:relative;overflow:hidden}
-.offer-feat::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:repeating-linear-gradient(135deg,rgba(239,236,230,.06) 0 2px,transparent 2px 34px)}
-.offer-feat .feat-badge{background:var(--paper);color:var(--wood)}
-.offer-feat h3{font-family:var(--sans);font-weight:600;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.02em;line-height:1.02;margin:0;position:relative}
-.offer-feat p{margin:0;max-width:64ch;font-size:14.5px;line-height:1.5;position:relative}
-.offer-feat .btn{align-self:start;background:var(--paper);color:var(--ink);border-color:var(--paper);margin-top:6px;position:relative}
-.offer-feat .btn:hover{background:var(--ink);color:var(--paper);border-color:var(--paper)}
+.offer-feat{background:var(--wood-dark);color:var(--paper);border:1px solid var(--ink);
+  padding:clamp(22px,3.4vw,44px);margin-top:clamp(36px,5vw,64px);display:grid;gap:14px}
+.offer-feat h3{font-family:var(--sans);font-weight:600;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.02em;line-height:1.02;margin:0}
+.offer-feat p{margin:0;max-width:64ch;font-size:14.5px;line-height:1.5;opacity:.92}
+.offer-feat .btn{align-self:start;background:var(--paper);color:var(--ink);border-color:var(--paper);margin-top:6px}
+.offer-feat .btn:hover{background:var(--wood);color:var(--paper);border-color:var(--wood)}
 
 /* ── Acordeón (títulos plegables) ─────────────────── */
 details.sec{padding:0}
