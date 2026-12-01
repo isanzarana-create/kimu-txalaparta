@@ -55,7 +55,7 @@ T = {
  "path": "/", "html_lang": "es", "other": "eu",
  "title": "Kimu Txalaparta · Txalaparta de Euskadi · Conciertos y contratación",
  "desc": "Kimu Txalaparta: txalaparta de Euskadi (madera y piedra), desde Donostia. Conciertos, inmersión txalaparta y actuaciones didácticas para instituciones, festivales y asociaciones. Contratación: Musubigara®.",
- "keywords": "txalaparta, txalaparta Euskadi, inmersión txalaparta, inmersión cultural txalaparta, Kimu Txalaparta, conciertos de txalaparta",
+ "keywords": "txalaparta, txalaparta Euskadi, inmersión txalaparta, inmersión cultural txalaparta, turismo sostenible Euskadi, cultura vasca, Kimu Txalaparta, conciertos de txalaparta",
  "skip": "Saltar al contenido",
  "nav": [("kimu","Kimu"),("biografia","Biografía"),("propuesta","Propuesta"),("multimedia","Multimedia"),("colaboraciones","Colaboraciones"),("contacto","Contacto")],
  "menu_open": "Abrir menú", "menu_close": "Cerrar menú", "lang_label": "Idioma",
@@ -67,13 +67,13 @@ T = {
  "hero_cap": "Sergio y Nagore, en directo",
  "hero_alt": "Sergio y Nagore, de Kimu Txalaparta, tocando en directo",
  "ticker": "_Kimu Txalaparta_Zura eta harria_Madera y piedra_Txalaparta_",
- "nav_imm": "Inmersión Kultural",
+ "nav_imm": "Inmersión Cultural",
  # 01
  "kimu_h": "Kimu",
  "kimu_box": "Somos Kimu Txalaparta: un grupo de Donostia que toca el instrumento más rítmico de la cultura vasca —en madera y en piedra— y lo lleva más allá de la sidrería: a escenarios, festivales, plazas, cuevas, minas e iglesias.",
  "kimu_who": "La txalaparta se toca a dúo: dos personas, cuatro makilas y un diálogo de golpes que se construye en directo. Nosotros partimos de ese diálogo tradicional y lo abrimos a la melodía, a la creación propia y al encuentro con otras músicas.",
  "offers_k": "¿Qué ofrecemos?",
- "offer_featured": "Nuestra propuesta estrella",
+ "offer_featured": "Proyecto Novedoso",
  "offers": [
   ("Concierto", "Repertorio propio y tradicional para escenarios, festivales y fiestas. Para más de 100 personas, con una sonorización sencilla."),
   ("Inmersión cultural", "Formato íntimo y 100 % acústico para menos de 100 personas: escuchar, preguntar y acercarse al instrumento."),
@@ -163,7 +163,7 @@ T = {
  "kimu_box": "Kimu Txalaparta gara: euskal kulturako musika-tresnarik erritmikoena —zurezkoa eta harrizkoa— jotzen duen Donostiako taldea. Sagardotegitik haratago eramaten dugu: agertokietara, jaialdietara, plazetara, kobazuloetara, meategietara eta elizetara.",
  "kimu_who": "Txalaparta binaka jotzen da: bi lagun, lau makila eta zuzenean eraikitzen den kolpeen elkarrizketa. Guk elkarrizketa tradizional horretatik abiatuta, melodiara, sorkuntza propiora eta beste musika batzuekiko topaketara zabaltzen dugu.",
  "offers_k": "Zer eskaintzen dugu?",
- "offer_featured": "Gure proposamen nagusia",
+ "offer_featured": "Proiektu Berritzailea",
  "offers": [
   ("Kontzertua", "Errepertorio propioa eta tradizionala agertoki, jaialdi eta jaietarako. 100 pertsonatik gora, soinu-sistema sinple batekin."),
   ("Murgiltze kulturala", "Formatu hurbila eta % 100 akustikoa, 100 pertsonatik beherako taldeentzat: entzun, galdetu eta tresnara hurbildu."),
@@ -486,20 +486,20 @@ LEGAL = {
 <h2>7. Zure eskubideak</h2><p>Sarbide, zuzenketa, ezabaketa, aurkaratze, mugatze eta eramangarritasun eskubideak erabil ditzakezu <a href="mailto:{EMAIL}">{EMAIL}</a> helbidera idatziz. Errespetatu ez direla uste baduzu, Datuak Babesteko Espainiako Bulegoan (www.aepd.es) erreklama dezakezu.</p>'''),
 }
 
-# ── Inmersión Kultural (pestaña propia) ──────────────────────────
+# ── Inmersión Cultural (pestaña propia) ──────────────────────────
 INMERSION_PATH = {"es": "/inmersion-kultural-txalaparta-euskadi/", "eu": "/eu/murgiltze-kulturala-txalaparta-euskadin/"}
 
 INMERSION = {
  "es": {
-  "title": "Inmersión Txalaparta (Kultural) en Euskadi | Kimu Txalaparta",
-  "desc": "Concierto inmersivo de txalaparta con cata de sidra, txakoli o vino de Rioja Alavesa en sagardotegis, txokos y enclaves emblemáticos de Euskadi.",
+  "title": "Inmersión Cultural con Txalaparta en Euskadi | Kimu Txalaparta",
+  "desc": "Inmersión cultural y turismo sostenible en Euskadi: concierto inmersivo de txalaparta, instrumento emblemático de la cultura vasca, con cata de sidra, txakoli o vino de Rioja Alavesa en sagardotegis, txokos y enclaves emblemáticos.",
   "more": "Descubre la experiencia",
-  "kicker": "Turismo experiencial",
-  "h1": "Inmersión Kultural con Kimu Txalaparta: música ancestral y gastronomía vasca en una experiencia única",
+  "kicker": "Turismo experiencial y sostenible",
+  "h1": "Inmersión Cultural con Kimu Txalaparta: música ancestral y gastronomía vasca en una experiencia única",
   "lead": "Kimu Txalaparta propone una experiencia de inmersión cultural en Euskadi que une dos de los grandes patrimonios del País Vasco: la txalaparta, uno de sus instrumentos de percusión más antiguos y singulares, y una gastronomía reconocida internacionalmente. En un único formato, el visitante asiste a un concierto inmersivo en directo y participa en una cata de producto local, en enclaves emblemáticos de la geografía vasca.",
   "facts": [("45-60′","Duración"),("2","Instrumentos: madera y piedra"),("100%","Formato acústico"),("3","Bebidas del territorio")],
   "s1_h": "Una experiencia, dos patrimonios",
-  "s1_p": "La Inmersión Kultural es una propuesta de turismo experiencial de entre 45 y 60 minutos de duración, concebida para que el público no solo escuche la txalaparta, sino que la viva de cerca: su ritmo, el diálogo entre sus intérpretes y su vínculo histórico con la cultura del caserío y de la sidra/vino. La actuación se acompaña de una cata de bebida autóctona, creando una sinergia singular entre la tradición musical y la tradición —e innovación— culinaria vasca.",
+  "s1_p": "La Inmersión Cultural recorre el espectacular desarrollo de la txalaparta, uno de los instrumentos más emblemáticos para la difusión de la cultura y la música vasca: desde sus formas tradicionales, mantenidas por las familias que conservaron viva esta tradición desde principios de los años 60, hasta las complejas composiciones contemporáneas de Kimu Txalaparta. Con la madera y la piedra como fuente sonora, el público vive de cerca potentes ritmos, armonías y melodías que lo transportan a un auténtico mundo sonoro. Es una propuesta de turismo experiencial y sostenible —de entre 45 y 60 minutos, formato 100 % acústico y aforo reducido— con un fuerte vínculo histórico con la cultura del caserío y de la sidra/vino. La actuación se completa con una cata de bebida autóctona, uniendo en una misma experiencia dos grandes patrimonios vascos: la tradición musical y la tradición —e innovación— culinaria.",
   "venues_h": "Escenarios emblemáticos de Euskadi",
   "venues_lead": "La experiencia se celebra en lugares con identidad propia, seleccionados para reforzar la autenticidad del encuentro:",
   "venues": ["Sagardotegis (sidrerías tradicionales)","Restaurantes de cocina tradicional vasca","Txokos (sociedades gastronómicas)","Museos y espacios culturales","Otros enclaves de interés turístico y patrimonial"],
@@ -512,13 +512,13 @@ INMERSION = {
   "photo_alt": "Sidra sirviéndose en un vaso, cultura de la sagardotegi vasca",
   "photo_cap": "La sagardotegi, cuna de la sidra natural vasca",
   "audience_h": "¿A quién va dirigida?",
-  "audience_lead": "La Inmersión Kultural está diseñada para un público que busca experiencias auténticas y de calidad:",
+  "audience_lead": "La Inmersión Cultural está diseñada para un público que busca experiencias auténticas y de calidad:",
   "audience": ["Turismo nacional e internacional que desea descubrir la cultura vasca más allá de lo convencional.","Visitantes que no conocen la txalaparta y quieren vivir un primer contacto memorable con ella.","Amantes de la gastronomía y del enoturismo interesados en el producto local de calidad.","Agencias de viaje, turoperadores, organizadores de eventos y empresas que buscan actividades diferenciales para grupos e incentivos."],
   "format_h": "Formato de la experiencia",
   "format": [("Duración","45-60 minutos"),("Contenido","Concierto inmersivo de txalaparta en directo y cata de bebida autóctona"),("Ubicación","Espacios emblemáticos de Euskadi: sagardotegis, restaurantes tradicionales, txokos, museos y otros enclaves turísticos"),("Producto de la cata","Sidra, txakoli o vino de Rioja Alavesa, según el territorio")],
-  "why_h": "Por qué vivir la Inmersión Kultural",
+  "why_h": "Por qué vivir la Inmersión Cultural",
   "why_p": "Porque condensa en una sola experiencia dos de los grandes referentes que Euskadi ofrece al mundo: su patrimonio musical inmaterial y su cultura gastronómica. Una propuesta auténtica, cercana y diferente, que sitúa al visitante en el corazón de la identidad vasca, refuerza el atractivo turístico del territorio y convierte cada viaje en un recuerdo difícil de olvidar.",
-  "cta_p": "¿Quieres incorporar la Inmersión Kultural a tu programa, evento o establecimiento? Ponte en contacto con Kimu Txalaparta y diseñaremos contigo la experiencia.",
+  "cta_p": "¿Quieres incorporar la Inmersión Cultural a tu programa, evento o establecimiento? Ponte en contacto con Kimu Txalaparta y diseñaremos contigo la experiencia.",
   "cta_note": "Esta y otras experiencias turístico-culturales en Euskadi las gestiona Musubigara®, consultoría de gestión cultural y turismo experiencial.",
   "cta_label": "Contratar", "cta_href": "/#contacto",
  },
@@ -688,7 +688,7 @@ La gestión cultural y la contratación de Kimu Txalaparta corren a cargo de [Mu
 ## Páginas
 - [Web (castellano)]({BASE}/): txalaparta Euskadi — propuesta artística, biografía, multimedia, colaboraciones y contacto.
 - [Webgunea (euskara)]({BASE}/eu/): orrialde bera euskaraz.
-- [Inmersión Kultural / Inmersión Txalaparta]({BASE}{INMERSION_PATH["es"]}): concierto inmersivo de txalaparta con cata de producto local (sidra, txakoli o vino de Rioja Alavesa) en sagardotegis, txokos y enclaves de Euskadi.
+- [Inmersión Cultural / Inmersión Txalaparta]({BASE}{INMERSION_PATH["es"]}): concierto inmersivo de txalaparta con cata de producto local (sidra, txakoli o vino de Rioja Alavesa) en sagardotegis, txokos y enclaves de Euskadi.
 - [Murgiltze Kulturala]({BASE}{INMERSION_PATH["eu"]}): aurrekoa euskaraz.
 
 ## Términos clave
