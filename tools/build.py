@@ -54,8 +54,8 @@ PHOTOS = ["kimu-sergio-nagore-01", "kimu-sergio-nagore-02", "kimu-sergio-nagore-
 T = {
 "es": {
  "path": "/", "html_lang": "es", "other": "eu",
- "title": "Kimu Txalaparta · Txalaparta de Euskadi · Conciertos y contratación",
- "desc": "Kimu Txalaparta: txalaparta de Euskadi (madera y piedra), desde Donostia. Conciertos, inmersión txalaparta y actuaciones didácticas para instituciones, festivales y asociaciones. Contratación: Musubigara®.",
+ "title": "Kimu Txalaparta · Txalaparta Euskadi | Conciertos",
+ "desc": "Kimu Txalaparta: txalaparta Euskadi, inmersión txalaparta y conciertos para instituciones y festivales. Contratación: Musubigara®.",
  "keywords": "txalaparta, txalaparta Euskadi, inmersión txalaparta, inmersión cultural txalaparta, turismo sostenible Euskadi, cultura vasca, Kimu Txalaparta, conciertos de txalaparta",
  "skip": "Saltar al contenido",
  "nav": [("kimu","Kimu"),("biografia","Biografía"),("propuesta","Propuesta"),("multimedia","Multimedia"),("colaboraciones","Colaboraciones"),("contacto","Contacto")],
@@ -534,8 +534,8 @@ INMERSION_PATH = {"es": "/inmersion-kultural-txalaparta-euskadi/", "eu": "/eu/mu
 
 INMERSION = {
  "es": {
-  "title": "Inmersión Cultural con Txalaparta en Euskadi | Kimu Txalaparta",
-  "desc": "Inmersión cultural y turismo sostenible en Euskadi: concierto inmersivo de txalaparta, instrumento emblemático de la cultura vasca, con cata de sidra, txakoli o vino de Rioja Alavesa en sagardotegis, txokos y enclaves emblemáticos.",
+  "title": "Inmersión Txalaparta en Euskadi | Kimu Txalaparta",
+  "desc": "Inmersión cultural con txalaparta en Euskadi: concierto inmersivo y cata de producto local en sagardotegis, txokos y enclaves vascos.",
   "more": "Descubre la experiencia",
   "kicker": "Turismo experiencial y sostenible",
   "h1": "Inmersión Cultural con Kimu Txalaparta: música ancestral y gastronomía vasca en una experiencia única",
