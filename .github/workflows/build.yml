@@ -1,0 +1,53 @@
+name: Build public/ desde tools/build.py
+
+# Mantiene public/ (lo que sirve Netlify, sin build propio) sincronizado con
+# tools/build.py. Si alguien edita build.py y olvida ejecutarlo, este workflow
+# lo ejecuta en CI y sube automáticamente el HTML regenerado.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/build.py"
+      - ".github/workflows/build.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-public-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar public/
+        run: python3 tools/build.py
+
+      - name: Comprobar si public/ ha cambiado
+        id: diff
+        run: |
+          if git status --porcelain public | grep -q .; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commitear y subir public/ regenerado
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public
+          git commit -m "chore: regenerar public/ desde tools/build.py [skip ci]"
+          git push
