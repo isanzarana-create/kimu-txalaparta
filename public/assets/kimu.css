@@ -80,7 +80,7 @@ main{display:block}
 .card{border:1px solid var(--ink);background:var(--bg);padding:clamp(14px,1.8vw,22px);font-size:13px;position:relative}
 .card h3{font-family:var(--sans);font-weight:600;font-size:clamp(20px,1.9vw,26px);letter-spacing:-.02em;line-height:1.05;margin:0 0 10px}
 .card p{margin:0}
-.feat-badge{display:inline-flex;align-items:center;gap:6px;background:var(--wood);color:var(--paper);font-family:var(--mono);font-size:10.5px;
+.feat-badge{display:inline-flex;align-items:center;gap:6px;background:var(--paper);color:var(--ink);font-family:var(--mono);font-size:10.5px;
   text-transform:uppercase;letter-spacing:.05em;padding:4px 10px;margin:0 0 14px}
 .feat-badge svg{width:13px;height:13px}
 
@@ -96,7 +96,7 @@ main{display:block}
 .offer-feat-line--h span{font-weight:600;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.02em;line-height:1.02;animation:tick 30s linear infinite}
 .offer-feat-line--p span{font-size:clamp(14px,1.6vw,18px);letter-spacing:-.01em;opacity:.8;animation:tick 46s linear infinite}
 .offer-feat .btn{align-self:start;background:var(--paper);color:var(--ink);border-color:var(--paper);margin-top:6px}
-.offer-feat .btn:hover{background:var(--wood);color:var(--paper);border-color:var(--wood)}
+.offer-feat .btn:hover{background:var(--ink);color:var(--paper);border-color:var(--paper)}
 
 /* ── Acordeón (títulos plegables) ─────────────────── */
 details.sec{padding:0}
