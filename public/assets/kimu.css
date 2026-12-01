@@ -80,9 +80,20 @@ main{display:block}
 .card{border:1px solid var(--ink);background:var(--bg);padding:clamp(14px,1.8vw,22px);font-size:13px;position:relative}
 .card h3{font-family:var(--sans);font-weight:600;font-size:clamp(20px,1.9vw,26px);letter-spacing:-.02em;line-height:1.05;margin:0 0 10px}
 .card p{margin:0}
-.card.feat{border:2px solid var(--wood);background:var(--paper);z-index:1}
-.feat-badge{display:inline-block;background:var(--wood);color:var(--paper);font-family:var(--mono);font-size:10.5px;
-  text-transform:uppercase;letter-spacing:.05em;padding:3px 8px;margin:0 0 14px}
+.feat-badge{display:inline-flex;align-items:center;gap:6px;background:var(--wood);color:var(--paper);font-family:var(--mono);font-size:10.5px;
+  text-transform:uppercase;letter-spacing:.05em;padding:4px 10px;margin:0 0 14px}
+.feat-badge svg{width:13px;height:13px}
+
+/* ── Oferta destacada (Inmersión cultural) ────────── */
+.offer-feat{background:var(--wood);color:var(--paper);border:1px solid var(--ink);
+  padding:clamp(22px,3.4vw,44px);margin-top:clamp(36px,5vw,64px);display:grid;gap:14px;position:relative;overflow:hidden}
+.offer-feat::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(135deg,rgba(239,236,230,.06) 0 2px,transparent 2px 34px)}
+.offer-feat .feat-badge{background:var(--paper);color:var(--wood)}
+.offer-feat h3{font-family:var(--sans);font-weight:600;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.02em;line-height:1.02;margin:0;position:relative}
+.offer-feat p{margin:0;max-width:64ch;font-size:14.5px;line-height:1.5;position:relative}
+.offer-feat .btn{align-self:start;background:var(--paper);color:var(--ink);border-color:var(--paper);margin-top:6px;position:relative}
+.offer-feat .btn:hover{background:var(--ink);color:var(--paper);border-color:var(--paper)}
 
 /* ── Acordeón (títulos plegables) ─────────────────── */
 details.sec{padding:0}
@@ -139,7 +150,7 @@ summary:focus-visible{outline:3px solid var(--wood);outline-offset:2px}
 .intro{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:0;row-gap:28px}
 .intro .box{grid-column:1 / span 4}
 .intro .who{grid-column:6 / span 4;font-size:14px;align-self:end}
-.offers{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(36px,5vw,64px)}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(20px,3vw,32px)}
 .offers .card{margin:-1px 0 0 -1px}
 .offers .card .n{font-size:11px;display:block;margin-bottom:24px}
 .why{display:grid;grid-template-columns:repeat(var(--cols),1fr);margin-top:clamp(40px,6vw,80px)}

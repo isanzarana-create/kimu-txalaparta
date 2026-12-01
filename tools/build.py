@@ -35,6 +35,7 @@ ICON = {
  "wa": '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.3A8.5 8.5 0 1 1 20.5 11.7z"/><path d="M9.4 8.5c.2 0 .4.1.5.3l.7 1.5c.1.2 0 .4-.1.5l-.5.5c-.1.1-.1.2-.1.3.3.9 1.5 2.1 2.4 2.4.1 0 .2 0 .3-.1l.5-.5c.1-.1.3-.2.5-.1l1.5.7c.2.1.3.3.3.5 0 1-.8 1.7-1.7 1.7-2.9 0-5.9-3-5.9-5.9 0-.9.7-1.7 1.6-1.8z"/></svg>',
  "arrow": '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>',
  "dl": '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>',
+ "wave": '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="2.2"/><path d="M12 4.2v3.4"/><path d="M12 16.4v3.4"/><path d="M4.2 12h3.4"/><path d="M16.4 12h3.4"/><path d="M6.8 6.8l2.4 2.4"/><path d="M14.8 14.8l2.4 2.4"/><path d="M17.2 6.8l-2.4 2.4"/><path d="M9.2 14.8l-2.4 2.4"/></svg>',
 }
 
 VIDEOS = [  # id, título, miniatura grande
@@ -76,7 +77,7 @@ T = {
  "offer_featured": "Proyecto Novedoso",
  "offers": [
   ("Concierto", "Repertorio propio y tradicional para escenarios, festivales y fiestas. Para más de 100 personas, con una sonorización sencilla."),
-  ("Inmersión cultural", "Formato íntimo y 100 % acústico para menos de 100 personas: escuchar, preguntar y acercarse al instrumento."),
+  ("Inmersión cultural", "Turismo sostenible y 100 % acústico para menos de 100 personas: vive de cerca la txalaparta, instrumento emblemático de la cultura vasca."),
   ("Actuación didáctica", "Para centros educativos, asociaciones y programas culturales: historia, técnica y juego rítmico con el público."),
   ("Eventos y protocolo", "Congresos, recepciones institucionales, homenajes, bodas y celebraciones que piden un momento con identidad."),
  ],
@@ -166,7 +167,7 @@ T = {
  "offer_featured": "Proiektu Berritzailea",
  "offers": [
   ("Kontzertua", "Errepertorio propioa eta tradizionala agertoki, jaialdi eta jaietarako. 100 pertsonatik gora, soinu-sistema sinple batekin."),
-  ("Murgiltze kulturala", "Formatu hurbila eta % 100 akustikoa, 100 pertsonatik beherako taldeentzat: entzun, galdetu eta tresnara hurbildu."),
+  ("Murgiltze kulturala", "Turismo jasangarria eta % 100 akustikoa, 100 pertsonatik beherako taldeentzat: bizi hurbiletik txalaparta, euskal kulturaren tresnarik enblematikoenetako bat."),
   ("Emanaldi pedagogikoa", "Ikastetxe, elkarte eta kultur programetarako: historia, teknika eta jolas erritmikoa publikoarekin."),
   ("Ekitaldiak eta protokoloa", "Kongresuak, harrera instituzionalak, omenaldiak, ezkontzak eta nortasuna behar duten ospakizunak."),
  ],
@@ -334,6 +335,36 @@ def jsonld(t):
     }
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
 
+def jsonld_inmersion(lang):
+    t = T[lang]
+    m = INMERSION[lang]
+    path = INMERSION_PATH[lang]
+    data = {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": m["h1"],
+          "serviceType": m["kicker"],
+          "description": m["desc"],
+          "url": BASE + path,
+          "inLanguage": t["html_lang"],
+          "areaServed": {"@type": "Place", "name": "Euskadi"},
+          "provider": {"@type": "MusicGroup", "name": "Kimu Txalaparta", "url": BASE + t["path"]},
+          "audience": {"@type": "Audience", "audienceType": ", ".join(a.rstrip(".") for a in m["audience"])},
+          "offers": {"@type": "Offer", "url": BASE + path, "availability": "https://schema.org/InStock"},
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Kimu Txalaparta", "item": BASE + t["path"]},
+            {"@type": "ListItem", "position": 2, "name": t["nav_imm"], "item": BASE + path},
+          ],
+        },
+      ],
+    }
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
+
 def home(lang):
     t = T[lang]
     other = T[t["other"]]
@@ -353,20 +384,25 @@ def home(lang):
 </div></section>
 <div class="ticker" aria-hidden="true"><span>{(e(t["ticker"])*6)}</span></div>''')
     # 01
+    feat_idx = 2  # posición (1-indexada) de la oferta destacada: Inmersión cultural
+    feat_h, feat_p = t["offers"][feat_idx-1]
+    offer_feat = f'''<div class="offer-feat reveal">
+<span class="feat-badge">{ICON["wave"]} {e(t["offer_featured"])}</span>
+<h3>{e(feat_h)}</h3>
+<p>{e(feat_p)}</p>
+<a class="btn" href="{INMERSION_PATH[lang]}">{e(INMERSION[lang]["more"])} {ICON["arrow"]}</a>
+</div>'''
     offers = "".join(
-        f'<article class="card{" feat" if i == 2 else ""}">' +
-        (f'<span class="feat-badge">★ {e(t["offer_featured"])}</span>' if i == 2 else '') +
-        f'<span class="n">[0{i}]</span><h3>{e(h)}</h3><p>{e(p)}</p>' +
-        (f'<p style="margin-top:10px"><a href="{INMERSION_PATH[lang]}"><strong>{e(INMERSION[lang]["more"])}</strong> →</a></p>' if i == 2 else '') +
-        '</article>'
-        for i,(h,p) in enumerate(t["offers"],1))
+        f'<article class="card reveal" style="--d:{.05*n}s"><span class="n">[0{n}]</span><h3>{e(h)}</h3><p>{e(p)}</p></article>'
+        for n,(i,(h,p)) in enumerate(((i,o) for i,o in enumerate(t["offers"],1) if i != feat_idx), 1))
     why = "".join(f"<li>{e(w).replace('Musubigara®','<a href=\"'+MUSUBI+'\" target=\"_blank\" rel=\"noopener\">Musubigara®</a>')}</li>" for w in t["why"])
     out.append(f'''<details class="sec acc" id="kimu" open>
 <summary><h2 class="sec-h" id="kimu-t"><span class="idx">[01]</span>{t["kimu_h"]}</h2></summary>
 <div class="acc-body">
 <div class="intro"><p class="box">{e(t["kimu_box"])}</p><p class="who">{e(t["kimu_who"])}</p></div>
 <p class="kicker" style="margin-top:56px">{t["offers_k"]}</p>
-<div class="offers" style="margin-top:0">{offers}</div>
+{offer_feat}
+<div class="offers">{offers}</div>
 <div class="why"><h3>{t["why_h"]}</h3><ul>{why}</ul></div>
 </div></details>''')
     # 02
@@ -569,7 +605,7 @@ def inmersion_page(lang):
     audience = "".join(f'<article class="card reveal" style="--d:{.06*i}s"><span class="n">[{i+1:02d}]</span><p>{e(a)}</p></article>' for i,a in enumerate(m["audience"]))
     fmt = "".join(f'<div class="reveal" style="--d:{.06*i}s"><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for i,(a,b) in enumerate(m["format"]))
 
-    out = [head(t, m["title"], m["desc"], path, es_p, eu_p), "<body>",
+    out = [head(t, m["title"], m["desc"], path, es_p, eu_p, jsonld_inmersion(lang)), "<body>",
            topbar(t, home_p, es_p, eu_p, home_p),
            '<main id="main">']
 
