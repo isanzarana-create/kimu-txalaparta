@@ -69,6 +69,7 @@ T = {
  "hero_alt": "Sergio y Nagore, de Kimu Txalaparta, tocando en directo",
  "ticker": "_Kimu Txalaparta_Zura eta harria_Madera y piedra_Txalaparta_",
  "nav_imm": "Inmersión Cultural",
+ "imm_ticker": "_Inmersión Cultural_Turismo Sostenible_Txalaparta Euskadi_Cultura Vasca_",
  # 01
  "kimu_h": "Kimu",
  "kimu_box": "Somos Kimu Txalaparta: un grupo de Donostia que toca el instrumento más rítmico de la cultura vasca —en madera y en piedra— y lo lleva más allá de la sidrería: a escenarios, festivales, plazas, cuevas, minas e iglesias.",
@@ -160,6 +161,7 @@ T = {
  "hero_alt": "Sergio eta Nagore, Kimu Txalapartakoak, zuzenean jotzen",
  "ticker": "_Kimu Txalaparta_Zura eta harria_Madera y piedra_Txalaparta_",
  "nav_imm": "Murgiltze Kulturala",
+ "imm_ticker": "_Murgiltze Kulturala_Turismo Jasangarria_Txalaparta Euskadin_Euskal Kultura_",
  "kimu_h": "Kimu",
  "kimu_box": "Kimu Txalaparta gara: euskal kulturako musika-tresnarik erritmikoena —zurezkoa eta harrizkoa— jotzen duen Donostiako taldea. Sagardotegitik haratago eramaten dugu: agertokietara, jaialdietara, plazetara, kobazuloetara, meategietara eta elizetara.",
  "kimu_who": "Txalaparta binaka jotzen da: bi lagun, lau makila eta zuzenean eraikitzen den kolpeen elkarrizketa. Guk elkarrizketa tradizional horretatik abiatuta, melodiara, sorkuntza propiora eta beste musika batzuekiko topaketara zabaltzen dugu.",
@@ -387,6 +389,7 @@ def home(lang):
     feat_idx = 2  # posición (1-indexada) de la oferta destacada: Inmersión cultural
     feat_h, feat_p = t["offers"][feat_idx-1]
     offer_feat = f'''<div class="offer-feat reveal">
+<div class="offer-feat-ticker" aria-hidden="true"><span>{(e(t["imm_ticker"])*6)}</span></div>
 <span class="feat-badge">{ICON["wave"]} {e(t["offer_featured"])}</span>
 <h3>{e(feat_h)}</h3>
 <p>{e(feat_p)}</p>
