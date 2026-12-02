@@ -574,15 +574,17 @@ def home(lang):
     # Portada
     out.append(f'''<section class="hero" aria-label="Kimu Txalaparta">
 <h1 class="vh">Kimu Txalaparta</h1>
+<div class="hero-fold">
 <div class="grid hero-land">
-<p class="box hero-box">{t["hero_box"]}</p>
-<div class="hero-side">{"".join(f"<p>{e(p).replace('Musubigara®','<a href=\"'+MUSUBI+'\" target=\"_blank\" rel=\"noopener\">Musubigara®</a>')}</p>" for p in t["hero_side"])}</div>
-<div class="hero-ctas"><a class="btn" href="#contacto">{t["cta_hire"]} {ICON["arrow"]}</a><a class="btn ghost" href="#multimedia">{t["cta_watch"]}</a></div>
+<p class="box hero-box reveal">{t["hero_box"]}</p>
+<div class="hero-side reveal" style="--d:.12s">{"".join(f"<p>{e(p).replace('Musubigara®','<a href=\"'+MUSUBI+'\" target=\"_blank\" rel=\"noopener\">Musubigara®</a>')}</p>" for p in t["hero_side"])}</div>
+<div class="hero-ctas reveal" style="--d:.24s"><a class="btn" href="#contacto">{t["cta_hire"]} {ICON["arrow"]}</a><a class="btn ghost" href="#multimedia">{t["cta_watch"]}</a></div>
+</div>
+<div class="ticker" aria-hidden="true"><span>{(e(t["ticker"])*6)}</span></div>
 </div>
 <div class="grid hero-photo">
-<figure class="hero-img"><img src="/img/kimu-sergio-nagore-hero-l.webp" width="1280" height="720" alt="{e(t["hero_alt"])}" fetchpriority="high"><figcaption>{e(t["hero_cap"])}</figcaption></figure>
-</div></section>
-<div class="ticker" aria-hidden="true"><span>{(e(t["ticker"])*6)}</span></div>''')
+<figure class="hero-img reveal"><img src="/img/kimu-sergio-nagore-hero-l.webp" width="1280" height="720" alt="{e(t["hero_alt"])}" fetchpriority="high"><figcaption>{e(t["hero_cap"])}</figcaption></figure>
+</div></section>''')
     # 01
     feat_idx = 2  # posición (1-indexada) de la oferta destacada: Inmersión cultural
     feat_h, feat_p = t["offers"][feat_idx-1]
