@@ -18,6 +18,7 @@ IG = "https://www.instagram.com/kimutxalaparta/"
 YT = "https://www.youtube.com/@kimutxalaparta"
 FB = "https://www.facebook.com/kimutxalaparta/"
 SPOTIFY = "https://open.spotify.com/search/Kimu%20Txalaparta"  # PENDIENTE: enlace al perfil de artista
+SHOW_NAME = "Kimu Berriak"  # nombre del espectáculo de la oferta "Concierto" (no se traduce)
 MUSUBI = "https://musubigara.org"
 MUSUBI_LINK = f'<a href="{MUSUBI}" target="_blank" rel="noopener">Musubigara®</a>'
 
@@ -61,7 +62,7 @@ T = {
  "nav": [("kimu","Kimu"),("biografia","Biografía"),("propuesta","Propuesta"),("multimedia","Multimedia"),("colaboraciones","Colaboraciones"),("contacto","Contacto")],
  "menu_open": "Abrir menú", "menu_close": "Cerrar menú", "lang_label": "Idioma",
  "newtab": "se abre en una pestaña nueva",
- "hero_box": "Txalaparta de madera y de piedra. Ritmo ancestral vasco, creación de hoy. <em>Kimu</em> significa «brote»: la tradición que vuelve a crecer en cada concierto.",
+ "hero_box": "Txalaparta en madera y en piedra. Música ancestral vasca, creación de hoy. <em>Kimu</em> significa «brote»: la tradición, en simbiosis con la modernidad, que se renueva con cada concierto.",
  "hero_side": ["Conciertos, inmersión cultural y actuaciones didácticas para ayuntamientos, instituciones, festivales, asociaciones y agentes culturales.",
                "En euskera y en castellano. Gestión cultural y contratación: Musubigara®."],
  "cta_hire": "Contratar", "cta_watch": "Ver vídeos",
@@ -72,8 +73,9 @@ T = {
  "imm_ticker": "_Inmersión Cultural_Turismo Sostenible_Txalaparta Euskadi_Cultura Vasca_",
  # 01
  "kimu_h": "Kimu",
- "kimu_box": "Somos Kimu Txalaparta: un grupo de Donostia que toca el instrumento más rítmico de la cultura vasca —en madera y en piedra— y lo lleva más allá de la sidrería: a escenarios, festivales, plazas, cuevas, minas e iglesias.",
- "kimu_who": "La txalaparta se toca a dúo: dos personas, cuatro makilas y un diálogo de golpes que se construye en directo. Nosotros partimos de ese diálogo tradicional y lo abrimos a la melodía, a la creación propia y al encuentro con otras músicas.",
+ "kimu_box": "Somos Kimu Txalaparta: un grupo de Gipuzkoa que toca un instrumento peculiar de la cultura vasca —en madera y en piedra— y lo lleva más allá de la sidrería: a escenarios, festivales, plazas y cuevas.",
+ "kimu_who": "La txalaparta se toca entre dos o tres músicos: se basa en una alternancia rítmica y un diálogo que se construye en directo. Nosotros partimos de ese diálogo tradicional, y lo abrimos a la melodía, a la creación propia y al encuentro con otras músicas.",
+ "offer_show_label": "Espectáculo",
  "offers_k": "¿Qué ofrecemos?",
  "offer_featured": "Proyecto Novedoso",
  "offers": [
@@ -153,7 +155,7 @@ T = {
  "nav": [("kimu","Kimu"),("biografia","Biografia"),("propuesta","Proposamena"),("multimedia","Multimedia"),("colaboraciones","Lankidetzak"),("contacto","Harremana")],
  "menu_open": "Menua ireki", "menu_close": "Menua itxi", "lang_label": "Hizkuntza",
  "newtab": "fitxa berri batean irekitzen da",
- "hero_box": "Zurezko eta harrizko txalaparta. Antzinako euskal erritmoa, gaur egungo sorkuntza. <em>Kimu</em>: tradiziotik jaiotzen den adar berria, kontzertu bakoitzean hazten dena.",
+ "hero_box": "Zurezko eta harrizko txalaparta. Antzinako euskal musika, gaur egungo sorkuntza. <em>Kimu</em>: tradizioa, modernitatearekin bat eginda, kontzertu bakoitzean berritzen dena.",
  "hero_side": ["Kontzertuak, murgiltze kulturala eta emanaldi pedagogikoak udal, erakunde, jaialdi, elkarte eta kultur eragileentzat.",
                "Euskaraz eta gaztelaniaz. Kultur kudeaketa eta kontratazioa: Musubigara®."],
  "cta_hire": "Kontratatu", "cta_watch": "Bideoak ikusi",
@@ -163,8 +165,9 @@ T = {
  "nav_imm": "Murgiltze Kulturala",
  "imm_ticker": "_Murgiltze Kulturala_Turismo Jasangarria_Txalaparta Euskadin_Euskal Kultura_",
  "kimu_h": "Kimu",
- "kimu_box": "Kimu Txalaparta gara: euskal kulturako musika-tresnarik erritmikoena —zurezkoa eta harrizkoa— jotzen duen Donostiako taldea. Sagardotegitik haratago eramaten dugu: agertokietara, jaialdietara, plazetara, kobazuloetara, meategietara eta elizetara.",
- "kimu_who": "Txalaparta binaka jotzen da: bi lagun, lau makila eta zuzenean eraikitzen den kolpeen elkarrizketa. Guk elkarrizketa tradizional horretatik abiatuta, melodiara, sorkuntza propiora eta beste musika batzuekiko topaketara zabaltzen dugu.",
+ "kimu_box": "Kimu Txalaparta gara: Gipuzkoako talde bat, euskal kulturako musika-tresna berezi bat jotzen duena —zurezkoa eta harrizkoa— eta sagardotegitik haratago eramaten duena: agertokietara, jaialdietara, plazetara eta kobazuloetara.",
+ "kimu_who": "Txalaparta bi edo hiru musikariren artean jotzen da: erritmo-txandaketan eta zuzenean eraikitzen den elkarrizketan oinarritzen da. Guk elkarrizketa tradizional horretatik abiatuta, melodiara, sorkuntza propiora eta beste musika batzuekiko topaketara zabaltzen dugu.",
+ "offer_show_label": "Ikuskizuna",
  "offers_k": "Zer eskaintzen dugu?",
  "offer_featured": "Proiektu Berritzailea",
  "offers": [
@@ -230,9 +233,187 @@ T = {
  "thanks_h": "Eskerrik asko", "thanks_p": "Zure eskaera jaso dugu. Laster erantzungo dizugu ignacio@musubigara.org helbidetik.", "back": "Webgunera itzuli",
  "nf_h": "Ez da orria aurkitu", "nf_p": "Orri hau ez dago edo lekuz aldatu da.",
 },
+"en": {
+ "path": "/en/", "html_lang": "en",
+ "title": "Kimu Txalaparta · Basque Txalaparta | Concerts",
+ "desc": "Kimu Txalaparta: Basque txalaparta, cultural immersion and concerts for institutions and festivals. Booking: Musubigara®.",
+ "keywords": "txalaparta, Basque txalaparta, txalaparta immersion, cultural immersion txalaparta, sustainable tourism Basque Country, Basque culture, Kimu Txalaparta, txalaparta concerts",
+ "skip": "Skip to content",
+ "nav": [("kimu","Kimu"),("biografia","Biography"),("propuesta","Proposal"),("multimedia","Multimedia"),("colaboraciones","Collaborations"),("contacto","Contact")],
+ "menu_open": "Open menu", "menu_close": "Close menu", "lang_label": "Language",
+ "newtab": "opens in a new tab",
+ "hero_box": "Txalaparta in wood and in stone. Ancestral Basque music, created today. <em>Kimu</em> means «sprout»: tradition, in symbiosis with modernity, renewed with every concert.",
+ "hero_side": ["Concerts, cultural immersion and educational performances for town councils, institutions, festivals, associations and cultural bodies.",
+               "In Basque and in Spanish. Cultural management and booking: Musubigara®."],
+ "cta_hire": "Book us", "cta_watch": "Watch videos",
+ "hero_cap": "Sergio and Nagore, live",
+ "hero_alt": "Sergio and Nagore, of Kimu Txalaparta, playing live",
+ "ticker": "_Kimu Txalaparta_Wood and stone_Zura eta harria_Txalaparta_",
+ "nav_imm": "Cultural Immersion",
+ "imm_ticker": "_Cultural Immersion_Sustainable Tourism_Basque Txalaparta_Basque Culture_",
+ "kimu_h": "Kimu",
+ "kimu_box": "We are Kimu Txalaparta, a group from Gipuzkoa who play a distinctive instrument of Basque culture —in wood and in stone— and take it beyond the cider house: to stages, festivals, squares and caves.",
+ "kimu_who": "The txalaparta is played by two or three musicians: it is built on a rhythmic alternation and a dialogue created live. We start from that traditional dialogue and open it up to melody, to our own creation and to encounters with other music.",
+ "offers_k": "What do we offer?",
+ "offer_featured": "Novel Project",
+ "offer_show_label": "Show",
+ "offers": [
+  ("Concert", "Our own and traditional repertoire for stages, festivals and local celebrations. For more than 100 people, with simple sound reinforcement."),
+  ("Cultural immersion", "Sustainable tourism, 100% acoustic, for fewer than 100 people: experience the txalaparta, an emblematic instrument of Basque culture, up close."),
+  ("Educational performance", "For schools, associations and cultural programmes: history, technique and rhythmic play with the audience."),
+  ("Events and protocol", "Conferences, institutional receptions, tributes, weddings and celebrations that call for a moment with real identity."),
+ ],
+ "why_h": "Why Kimu?",
+ "why": [
+  "Two instruments, two soundscapes: wood, powerful and festive; stone, melodic and surprising.",
+  "Tradition and original creation: from age-old rhythms to unexpected versions, from Einaudi to Tetris.",
+  "Over a decade of experience, across the Basque Country and on stages such as Manila, Managua or Budapest.",
+  "Adaptable format and light logistics: acoustic in small venues and a simple rider for large audiences.",
+  "Mediation in Basque and Spanish: we tell the audience where the txalaparta comes from and how it is played.",
+  "A single point of contact: Musubigara® handles booking, paperwork and technical coordination.",
+  "Looking for cultural management for your festival, institution or artistic project? Musubigara® offers consultancy and artistic representation beyond Kimu Txalaparta.",
+ ],
+ "col_note": "All institutional management and booking of Kimu Txalaparta is coordinated by Musubigara®, cultural management consultancy.",
+ "foot_mgmt_desc": "Cultural management consultancy",
+ "bio_h": "Biography",
+ "bio": [
+  "Kimu was born in 2012, after years of playing together, with one question: how far can the txalaparta go? The group set out to explore the rhythmic, harmonic and melodic possibilities of an instrument born on the farmstead, tied to fieldwork and the cider festival, which by the mid-20th century had come close to disappearing. In September 2016 it released <em>Kimu</em>, its first album, conceived with the txalaparta as a solo instrument.",
+  "Since then the project has grown in two directions: towards stone, a txalaparta capable of building melodies, and towards places that resonate by themselves, such as the Arditurri mine in Oiartzun or the Isturitz caves. Its music videos and its versions with harp or of popular tunes have brought the txalaparta to new audiences, and its concerts have taken it from Donostia and the Errobi festival to cities such as Manila, Managua or Budapest.",
+ ],
+ "bio_alt": "Kimu Txalaparta playing the wooden txalaparta on stage",
+ "facts": [("2012","Kimu is born"),("2016","First album, «Kimu»"),("2","Txalapartas: wood and stone"),("3","Continents")],
+ "prop_h": "Artistic proposal",
+ "spec": [("Musicians on stage", "2"),("Instruments","Wooden and stone txalaparta"),("Duration", "60–75 min"),("Languages","Basque and Spanish")],
+ "instr": [
+  ("v-wCQIxSptv14", "Wooden txalaparta", "Wooden planks set on trestles, struck with makilak (sticks). This is the classic txalaparta: powerful, rhythmic and festive, the one that used to call people together when the cider was ready.", "Wooden txalaparta played by two musicians"),
+  ("v-bU86T62306g", "Stone txalaparta", "Tuned stone slabs that add notes to the rhythm. It makes it possible to build melodies and opens the txalaparta up to new repertoires and dialogues with other instruments.", "Stone txalaparta played in a church"),
+ ],
+ "rider_h": "Technical requirements",
+ "rider": [
+  "<strong>Venues for up to 100 people</strong> (cultural immersion format): no sound reinforcement is needed. The wooden and stone txalaparta carry plenty of volume on their own.",
+  "<strong>Large venues, outdoor spaces and festivals</strong> (over 100 people): sound reinforcement is recommended. 6 SM57 microphones on low stands (one for introductions) and 2 monitors are enough.",
+ ],
+ "rider_dl": "Download rider (PDF)", "rider_note": "Technical rider with sound and stage requirements. For any technical questions, write to us.",
+ "mm_h": "Multimedia",
+ "videos_h": "Videos", "videos_more": "YouTube channel",
+ "yt_note": "Videos load from YouTube (privacy-enhanced mode) only once you press «play».",
+ "play": "Play video",
+ "listen_h": "Listen", "listen_txt": "Listen to Kimu Txalaparta on Spotify.", "listen_btn": "Open Spotify",
+ "photos_h": "Photos", "photo_alt": "Kimu Txalaparta live",
+ "ig_h": "Instagram", "ig_txt": "Rehearsals, concerts and what happens backstage.",
+ "col_h": "Collaborations",
+ "col_lead": "Town councils, institutions, festivals, associations and media we have shared stages and projects with.",
+ "col_names": ["Errobi Festival", "Mikrofilm Festival", "France Bleu Pays Basque", "La Bretxa Market (Donostia)"],
+ "col_end": ", among others.",
+ "con_h": "Contact",
+ "con_box": "Programming a season, a festival or an institutional event? Tell us the date, place and expected audience and we will send you a proposal and a quote.",
+ "con_mgmt": "Cultural management and booking", "con_wa": "Write on WhatsApp",
+ "f": {"name":"Full name","org":"Organisation (town council, festival, association…)","email":"Email address","phone":"Phone (optional)",
+       "type":"Type of performance","types":["Concert","Cultural immersion (fewer than 100 people)","Educational performance","Event or protocol","Other"],
+       "date":"Expected date and place","cap":"Approximate audience size","msg":"Message",
+       "consent":'I have read the <a href="/en/privacy-policy/">privacy policy</a> and agree to my data being used to respond to my enquiry.',
+       "send":"Send request"},
+ "wa_text": "Hello, I'd like information about booking Kimu Txalaparta",
+ "cta_float": "Let's talk",
+ "foot_mgmt": "Cultural management and booking:", "legal": "Legal notice", "privacy": "Privacy policy",
+ "legal_path": "/en/legal-notice/", "privacy_path": "/en/privacy-policy/", "thanks_path": "/en/thank-you/",
+ "thanks_h": "Thank you", "thanks_p": "We have received your request. We will get back to you shortly from ignacio@musubigara.org.", "back": "Back to the site",
+ "nf_h": "Page not found", "nf_p": "This page does not exist or has moved.",
+},
+"fr": {
+ "path": "/fr/", "html_lang": "fr",
+ "title": "Kimu Txalaparta · Txalaparta basque | Concerts",
+ "desc": "Kimu Txalaparta : txalaparta basque, immersion culturelle et concerts pour institutions et festivals. Booking : Musubigara®.",
+ "keywords": "txalaparta, txalaparta basque, immersion txalaparta, immersion culturelle txalaparta, tourisme durable Pays Basque, culture basque, Kimu Txalaparta, concerts de txalaparta",
+ "skip": "Aller au contenu",
+ "nav": [("kimu","Kimu"),("biografia","Biographie"),("propuesta","Proposition"),("multimedia","Multimédia"),("colaboraciones","Collaborations"),("contacto","Contact")],
+ "menu_open": "Ouvrir le menu", "menu_close": "Fermer le menu", "lang_label": "Langue",
+ "newtab": "s'ouvre dans un nouvel onglet",
+ "hero_box": "Txalaparta en bois et en pierre. Musique ancestrale basque, création d'aujourd'hui. <em>Kimu</em> signifie « pousse » : la tradition, en symbiose avec la modernité, qui se renouvelle à chaque concert.",
+ "hero_side": ["Concerts, immersion culturelle et spectacles pédagogiques pour mairies, institutions, festivals, associations et acteurs culturels.",
+               "En basque et en espagnol. Gestion culturelle et booking : Musubigara®."],
+ "cta_hire": "Nous engager", "cta_watch": "Voir les vidéos",
+ "hero_cap": "Sergio et Nagore, en concert",
+ "hero_alt": "Sergio et Nagore, de Kimu Txalaparta, jouant en direct",
+ "ticker": "_Kimu Txalaparta_Bois et pierre_Zura eta harria_Txalaparta_",
+ "nav_imm": "Immersion Culturelle",
+ "imm_ticker": "_Immersion Culturelle_Tourisme Durable_Txalaparta Basque_Culture Basque_",
+ "kimu_h": "Kimu",
+ "kimu_box": "Nous sommes Kimu Txalaparta, un groupe du Gipuzkoa qui joue d'un instrument singulier de la culture basque —en bois et en pierre— et l'emmène au-delà de la cidrerie : sur les scènes, dans les festivals, les places et les grottes.",
+ "kimu_who": "La txalaparta se joue à deux ou trois musiciens : elle repose sur une alternance rythmique et un dialogue qui se construit en direct. Nous partons de ce dialogue traditionnel pour l'ouvrir à la mélodie, à la création propre et à la rencontre avec d'autres musiques.",
+ "offers_k": "Que proposons-nous ?",
+ "offer_featured": "Projet Novateur",
+ "offer_show_label": "Spectacle",
+ "offers": [
+  ("Concert", "Répertoire propre et traditionnel pour scènes, festivals et fêtes locales. Pour plus de 100 personnes, avec une sonorisation simple."),
+  ("Immersion culturelle", "Tourisme durable et 100 % acoustique, pour moins de 100 personnes : vivez de près la txalaparta, instrument emblématique de la culture basque."),
+  ("Spectacle pédagogique", "Pour établissements scolaires, associations et programmes culturels : histoire, technique et jeu rythmique avec le public."),
+  ("Événements et protocole", "Congrès, réceptions institutionnelles, hommages, mariages et célébrations qui demandent un moment porteur d'identité."),
+ ],
+ "why_h": "Pourquoi Kimu ?",
+ "why": [
+  "Deux instruments, deux paysages sonores : le bois, puissant et festif ; la pierre, mélodique et surprenante.",
+  "Tradition et création propre : des rythmes de toujours à des versions inattendues, d'Einaudi à Tetris.",
+  "Plus d'une décennie de parcours, au Pays Basque et sur des scènes comme Manille, Managua ou Budapest.",
+  "Format adaptable et logistique légère : acoustique dans les petites salles et une fiche technique simple pour les grandes jauges.",
+  "Médiation en basque et en espagnol : nous racontons au public d'où vient la txalaparta et comment elle se joue.",
+  "Un seul interlocuteur : Musubigara® s'occupe du booking, des démarches et de la coordination technique.",
+  "Vous cherchez une gestion culturelle pour votre festival, votre institution ou votre projet artistique ? Musubigara® propose conseil et représentation artistique au-delà de Kimu Txalaparta.",
+ ],
+ "col_note": "Toute la gestion institutionnelle et le booking de Kimu Txalaparta sont coordonnés par Musubigara®, conseil en gestion culturelle.",
+ "foot_mgmt_desc": "Conseil en gestion culturelle",
+ "bio_h": "Biographie",
+ "bio": [
+  "Kimu naît en 2012, après des années à jouer ensemble, avec une question : jusqu'où peut aller la txalaparta ? Le groupe s'est donné pour mission d'explorer les possibilités rythmiques, harmoniques et mélodiques d'un instrument né dans le caserío, lié aux travaux des champs et à la fête du cidre, et qui avait bien failli disparaître au milieu du XXe siècle. En septembre 2016, il sort <em>Kimu</em>, son premier disque, conçu avec la txalaparta comme instrument soliste.",
+  "Depuis, le projet a grandi dans deux directions : vers la pierre, une txalaparta capable de construire des mélodies, et vers des lieux qui résonnent par eux-mêmes, comme la mine d'Arditurri à Oiartzun ou les grottes d'Isturitz. Ses clips vidéo et ses versions à la harpe ou de musiques populaires ont rapproché la txalaparta de nouveaux publics, et ses concerts l'ont menée de Donostia et du festival Errobi à des villes comme Manille, Managua ou Budapest.",
+ ],
+ "bio_alt": "Kimu Txalaparta jouant la txalaparta en bois sur scène",
+ "facts": [("2012","Naissance de Kimu"),("2016","Premier disque, « Kimu »"),("2","Txalapartas : bois et pierre"),("3","Continents")],
+ "prop_h": "Proposition artistique",
+ "spec": [("Musiciens sur scène", "2"),("Instruments","Txalaparta en bois et en pierre"),("Durée", "60–75 min"),("Langues","Basque et espagnol")],
+ "instr": [
+  ("v-wCQIxSptv14", "Txalaparta en bois", "Des planches de bois posées sur des tréteaux, frappées avec des makilak (bâtons). C'est la txalaparta classique : puissante, rythmique et festive, celle qui appelait les gens quand le cidre était prêt.", "Txalaparta en bois jouée à deux"),
+  ("v-bU86T62306g", "Txalaparta en pierre", "Des dalles de pierre accordées qui ajoutent des notes au rythme. Elle permet de construire des mélodies et ouvre la txalaparta à de nouveaux répertoires et à des dialogues avec d'autres instruments.", "Txalaparta en pierre jouée dans une église"),
+ ],
+ "rider_h": "Fiche technique",
+ "rider": [
+  "<strong>Salles jusqu'à 100 personnes</strong> (format immersion culturelle) : pas besoin de sonorisation. La txalaparta en bois et en pierre porte déjà beaucoup de décibels.",
+  "<strong>Grandes salles, extérieurs et festivals</strong> (plus de 100 personnes) : il est préférable de sonoriser. 6 microphones SM57 sur pieds bas (dont un pour les présentations) et 2 retours suffisent.",
+ ],
+ "rider_dl": "Télécharger la fiche technique (PDF)", "rider_note": "Fiche technique avec les besoins en son et en scène. Pour toute question technique, écrivez-nous.",
+ "mm_h": "Multimédia",
+ "videos_h": "Vidéos", "videos_more": "Chaîne YouTube",
+ "yt_note": "Les vidéos se chargent depuis YouTube (mode confidentialité renforcée) seulement lorsque vous appuyez sur « lecture ».",
+ "play": "Lire la vidéo",
+ "listen_h": "Écouter", "listen_txt": "Écoutez Kimu Txalaparta sur Spotify.", "listen_btn": "Ouvrir Spotify",
+ "photos_h": "Photos", "photo_alt": "Kimu Txalaparta en concert",
+ "ig_h": "Instagram", "ig_txt": "Répétitions, concerts et les coulisses.",
+ "col_h": "Collaborations",
+ "col_lead": "Mairies, institutions, festivals, associations et médias avec qui nous avons partagé scènes et projets.",
+ "col_names": ["Festival Errobi", "Mikrofilm Festival", "France Bleu Pays Basque", "Marché de la Bretxa (Donostia)"],
+ "col_end": ", entre autres.",
+ "con_h": "Contact",
+ "con_box": "Vous programmez une saison, un festival ou un événement institutionnel ? Indiquez-nous la date, le lieu et la jauge prévue, et nous vous enverrons une proposition et un devis.",
+ "con_mgmt": "Gestion culturelle et booking", "con_wa": "Écrire sur WhatsApp",
+ "f": {"name":"Nom et prénom","org":"Structure (mairie, festival, association…)","email":"Adresse e-mail","phone":"Téléphone (facultatif)",
+       "type":"Type de prestation","types":["Concert","Immersion culturelle (moins de 100 personnes)","Spectacle pédagogique","Événement ou protocole","Autre"],
+       "date":"Date et lieu prévus","cap":"Jauge approximative","msg":"Message",
+       "consent":'J\'ai lu la <a href="/fr/politique-de-confidentialite/">politique de confidentialité</a> et j\'accepte que mes données soient utilisées pour répondre à ma demande.',
+       "send":"Envoyer la demande"},
+ "wa_text": "Bonjour, je souhaite des informations pour engager Kimu Txalaparta",
+ "cta_float": "Discutons-en",
+ "foot_mgmt": "Gestion culturelle et booking :", "legal": "Mentions légales", "privacy": "Politique de confidentialité",
+ "legal_path": "/fr/mentions-legales/", "privacy_path": "/fr/politique-de-confidentialite/", "thanks_path": "/fr/merci/",
+ "thanks_h": "Merci", "thanks_p": "Nous avons bien reçu votre demande. Nous vous répondrons sous peu depuis ignacio@musubigara.org.", "back": "Retour au site",
+ "nf_h": "Page introuvable", "nf_p": "Cette page n'existe pas ou a changé d'adresse.",
+},
 }
 T["es"]["ticker"] = "_Kimu Txalaparta_Madera y piedra_Zura eta harria_Txalaparta_"
 T["eu"]["ticker"] = "_Kimu Txalaparta_Zura eta harria_Madera y piedra_Txalaparta_"
+
+LANGS = ["eu", "es", "en", "fr"]  # orden de aparición en el selector de idioma
+LANG_LABEL = {"eu": "Eus", "es": "Cast", "en": "Eng", "fr": "Fr"}
+LANG_LOCALE = {"es": "es_ES", "eu": "eu_ES", "en": "en_US", "fr": "fr_FR"}
 
 def wa(t):
     from urllib.parse import quote
@@ -243,11 +424,13 @@ def social(t):
     return '<ul class="social">' + "".join(
         f'<li><a href="{e(u)}" target="_blank" rel="noopener" aria-label="{n} ({t["newtab"]})">{ICON[i]}</a></li>' for u,i,n in items) + "</ul>"
 
-def lang_nav(t, here_es, here_eu):
+def lang_nav(t, paths):
     cur = t["html_lang"]
-    return (f'<nav class="lang" aria-label="{t["lang_label"]}">'
-            f'<a href="{here_eu}" hreflang="eu" lang="eu"{" aria-current=\"true\"" if cur=="eu" else ""}>Eus</a> _ '
-            f'<a href="{here_es}" hreflang="es" lang="es"{" aria-current=\"true\"" if cur=="es" else ""}>Cast</a></nav>')
+    links = []
+    for lang in LANGS:
+        cur_attr = ' aria-current="true"' if cur == lang else ""
+        links.append(f'<a href="{paths[lang]}" hreflang="{lang}" lang="{lang}"{cur_attr}>{LANG_LABEL[lang]}</a>')
+    return f'<nav class="lang" aria-label="{t["lang_label"]}">' + " _ ".join(links) + "</nav>"
 
 def nav(t, prefix=""):
     items = "".join(
@@ -255,9 +438,10 @@ def nav(t, prefix=""):
     items += f'<li><a class="nav-feat" href="{INMERSION_PATH[t["html_lang"]]}">{e(t["nav_imm"])}</a></li>'
     return '<ul class="nav">' + items + "</ul>"
 
-def head(t, title, desc, canon, alt_es, alt_eu, extra="", noindex=False):
+def head(t, title, desc, canon, alt_paths, extra="", noindex=False):
     robots = '<meta name="robots" content="noindex">' if noindex else ""
     og_img = f"{BASE}/img/og.jpg"
+    hreflangs = "\n".join(f'<link rel="alternate" hreflang="{lang}" href="{BASE}{alt_paths[lang]}">' for lang in LANGS)
     return f'''<!doctype html>
 <html lang="{t["html_lang"]}">
 <head>
@@ -268,16 +452,15 @@ def head(t, title, desc, canon, alt_es, alt_eu, extra="", noindex=False):
 <meta name="keywords" content="{e(t["keywords"])}">
 {robots}
 <link rel="canonical" href="{BASE}{canon}">
-<link rel="alternate" hreflang="es" href="{BASE}{alt_es}">
-<link rel="alternate" hreflang="eu" href="{BASE}{alt_eu}">
-<link rel="alternate" hreflang="x-default" href="{BASE}{alt_es}">
+{hreflangs}
+<link rel="alternate" hreflang="x-default" href="{BASE}{alt_paths["es"]}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kimu Txalaparta">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{BASE}{canon}">
 <meta property="og:image" content="{og_img}">
-<meta property="og:locale" content="{"es_ES" if t["html_lang"]=="es" else "eu_ES"}">
+<meta property="og:locale" content="{LANG_LOCALE[t["html_lang"]]}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#D8D4CD">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -289,18 +472,18 @@ def head(t, title, desc, canon, alt_es, alt_eu, extra="", noindex=False):
 {extra}
 </head>'''
 
-def topbar(t, prefix, here_es, here_eu, home):
+def topbar(t, prefix, paths, home):
     return f'''<a class="skip" href="#main">{t["skip"]}</a>
 <header class="top">
 <a class="wordmark" href="{home}" aria-label="Kimu Txalaparta">KIMU<span class="u" aria-hidden="true"></span><small aria-hidden="true">TXALAPARTA</small></a>
 <div class="bar">
 <a class="brand-mini" href="{home}">KIMU_TXALAPARTA</a>
 {nav(t, prefix)}
-{lang_nav(t, here_es, here_eu)}
+{lang_nav(t, paths)}
 {social(t)}
 <button class="plus" id="plus" type="button" aria-expanded="false" aria-controls="panel" aria-label="{t["menu_open"]}" data-open="{t["menu_open"]}" data-close="{t["menu_close"]}"></button>
 </div>
-<div class="panel" id="panel">{nav(t, prefix)}{lang_nav(t, here_es, here_eu)}{social(t)}</div>
+<div class="panel" id="panel">{nav(t, prefix)}{lang_nav(t, paths)}{social(t)}</div>
 </header>'''
 
 def footer(t):
@@ -332,7 +515,7 @@ def jsonld(t):
       "inLanguage": t["html_lang"],
       "sameAs": [YT, IG, FB],
       "album": {"@type": "MusicAlbum", "name": "Kimu", "datePublished": "2016-09"},
-      "contactPoint": {"@type": "ContactPoint", "contactType": "booking", "email": EMAIL, "telephone": "+" + WA_NUM, "availableLanguage": ["eu", "es"]},
+      "contactPoint": {"@type": "ContactPoint", "contactType": "booking", "email": EMAIL, "telephone": "+" + WA_NUM, "availableLanguage": ["eu", "es", "en", "fr"]},
       "parentOrganization": {"@type": "Organization", "name": "Musubigara", "url": MUSUBI, "description": "Gestión cultural y contratación artística."},
     }
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
@@ -369,10 +552,9 @@ def jsonld_inmersion(lang):
 
 def home(lang):
     t = T[lang]
-    other = T[t["other"]]
-    es_p, eu_p = T["es"]["path"], T["eu"]["path"]
+    home_paths = {l: T[l]["path"] for l in LANGS}
     f = t["f"]
-    out = [head(t, t["title"], t["desc"], t["path"], es_p, eu_p, jsonld(t)), "<body>", topbar(t, "", es_p, eu_p, t["path"]), '<main id="main">']
+    out = [head(t, t["title"], t["desc"], t["path"], home_paths, jsonld(t)), "<body>", topbar(t, "", home_paths, t["path"]), '<main id="main">']
     # Portada
     out.append(f'''<section class="hero" aria-label="Kimu Txalaparta">
 <h1 class="vh">Kimu Txalaparta</h1>
@@ -399,9 +581,14 @@ def home(lang):
 <div class="offer-feat-line offer-feat-line--p" aria-hidden="true"><span>{feat_p_mq}</span></div>
 <a class="btn" href="{INMERSION_PATH[lang]}">{e(INMERSION[lang]["more"])} {ICON["arrow"]}</a>
 </div>'''
-    offers = "".join(
-        f'<article class="card reveal" style="--d:{.05*n}s"><span class="n">[0{n}]</span><h3>{e(h)}</h3><p>{e(p)}</p></article>'
-        for n,(i,(h,p)) in enumerate(((i,o) for i,o in enumerate(t["offers"],1) if i != feat_idx), 1))
+    offer_parts = []
+    for n,(i,(h,p)) in enumerate(((i,o) for i,o in enumerate(t["offers"],1) if i != feat_idx), 1):
+        if i == 1:
+            cls, show_tag = "card reveal card-highlight", f'<p class="show-tag">{e(t["offer_show_label"])}: «{SHOW_NAME}»</p>'
+        else:
+            cls, show_tag = "card reveal", ""
+        offer_parts.append(f'<article class="{cls}" style="--d:{.05*n}s"><span class="n">[0{n}]</span><h3>{e(h)}</h3>{show_tag}<p>{e(p)}</p></article>')
+    offers = "".join(offer_parts)
     why = "".join(f"<li>{e(w).replace('Musubigara®','<a href=\"'+MUSUBI+'\" target=\"_blank\" rel=\"noopener\">Musubigara®</a>')}</li>" for w in t["why"])
     out.append(f'''<details class="sec acc" id="kimu" open>
 <summary><h2 class="sec-h" id="kimu-t"><span class="idx">[01]</span>{t["kimu_h"]}</h2></summary>
@@ -424,7 +611,7 @@ def home(lang):
     # 03
     spec = "".join(f"<div><dt>{e(a)}</dt><dd>{b}</dd></div>" for a,b in t["spec"])
     instr = "".join(f'<article><img src="/img/{img}.webp" width="960" height="540" alt="{e(alt)}" loading="lazy"><div class="in"><h3>{e(h)}</h3><p>{e(p)}</p></div></article>' for img,h,p,alt in t["instr"])
-    rider_pdf = f"/descargas/kimu-txalaparta-rider-{lang}.pdf"
+    rider_pdf = f"/descargas/kimu-txalaparta-rider-{lang}.pdf" if lang in ("es", "eu") else "/descargas/kimu-txalaparta-rider-es.pdf"
     out.append(f'''<details class="sec acc" id="propuesta" open>
 <summary><h2 class="sec-h" id="prop-t"><span class="idx">[03]</span>{t["prop_h"]}</h2></summary>
 <div class="acc-body">
@@ -495,6 +682,12 @@ TITULAR_ES = (f"<p><strong>Titular:</strong> Ignacio Sanz Arana ({MUSUBI_LINK}, 
 TITULAR_EU = (f"<p><strong>Titularra:</strong> Ignacio Sanz Arana ({MUSUBI_LINK}, kultur kudeaketa), Kimu Txalapartaren kudeaketaren eta kontratazioaren arduraduna.<br>"
               "<strong>IFZ:</strong> 72752567W<br><strong>Helbidea:</strong> Pintor Pablo Uranga 12, 01008 Vitoria-Gasteiz (Araba), Espainia.<br>"
               f"<strong>Helbide elektronikoa:</strong> <a href=\"mailto:{EMAIL}\">{EMAIL}</a></p>")
+TITULAR_EN = (f"<p><strong>Owner:</strong> Ignacio Sanz Arana ({MUSUBI_LINK}, cultural management), responsible for the management and booking of Kimu Txalaparta.<br>"
+              "<strong>Tax ID (NIF):</strong> 72752567W<br><strong>Address:</strong> Pintor Pablo Uranga 12, 01008 Vitoria-Gasteiz (Álava), Spain.<br>"
+              f"<strong>Email:</strong> <a href=\"mailto:{EMAIL}\">{EMAIL}</a></p>")
+TITULAR_FR = (f"<p><strong>Titulaire :</strong> Ignacio Sanz Arana ({MUSUBI_LINK}, gestion culturelle), responsable de la gestion et du booking de Kimu Txalaparta.<br>"
+              "<strong>NIF :</strong> 72752567W<br><strong>Adresse :</strong> Pintor Pablo Uranga 12, 01008 Vitoria-Gasteiz (Álava), Espagne.<br>"
+              f"<strong>E-mail :</strong> <a href=\"mailto:{EMAIL}\">{EMAIL}</a></p>")
 
 LEGAL = {
  ("es","legal"): ("Aviso legal", f'''<p>Última actualización: 16 de noviembre de 2026</p>
@@ -527,10 +720,45 @@ LEGAL = {
 <h2>5. YouTube bideoak eta cookieak</h2><p>Webgune honek ez du cookie propiorik ez analisi-tresnarik erabiltzen. Bideoak irudi gisa erakusten dira, eta YouTuberen erreproduzigailua (youtube-nocookie.com domeinua) «play» sakatzen duzunean bakarrik kargatzen da; une horretatik aurrera, YouTubek bere politikaren arabera trata ditzake datuak.</p>
 <h2>6. Kontserbazio-epea</h2><p>Zure eskaera kudeatzen den bitartean eta, ondoren, blokeatuta, legezko preskripzio-epeetan.</p>
 <h2>7. Zure eskubideak</h2><p>Sarbide, zuzenketa, ezabaketa, aurkaratze, mugatze eta eramangarritasun eskubideak erabil ditzakezu <a href="mailto:{EMAIL}">{EMAIL}</a> helbidera idatziz. Errespetatu ez direla uste baduzu, Datuak Babesteko Espainiako Bulegoan (www.aepd.es) erreklama dezakezu.</p>'''),
+ ("en","legal"): ("Legal notice", f'''<p>Last updated: 16 November 2026</p>
+<h2>1. Identifying information</h2><p>In compliance with article 10 of Spanish Law 34/2002 on Information Society Services and Electronic Commerce (LSSI-CE), you are informed that this website belongs to:</p>{TITULAR_EN}
+<h2>2. Purpose and terms of use</h2><p>This website presents the Kimu Txalaparta music project and allows visitors to request information in order to book it. Accessing and using the website grants the status of user and implies acceptance of this legal notice. Users agree to make appropriate use of the content, in accordance with the law, good faith and public order.</p>
+<h2>3. Intellectual and industrial property</h2><p>The texts, photographs, videos, design and other content of this website belong to Kimu Txalaparta, to {MUSUBI_LINK} or to their respective authors, and are used with due authorisation. Their reproduction, distribution, public communication or transformation without express written authorisation is prohibited.</p>
+<h2>4. Liability</h2><p>Every effort is made to keep the information accurate and up to date, but neither the absence of errors nor the continuous availability of the site can be guaranteed. The website contains links to third-party sites (YouTube, Instagram, Spotify, Facebook, WhatsApp) whose content is not controlled and for which no responsibility is assumed.</p>
+<h2>5. Data protection and cookies</h2><p>The processing of personal data is governed by the <a href="/en/privacy-policy/">privacy policy</a>. This website does not install its own or analytics cookies.</p>
+<h2>6. Applicable law and jurisdiction</h2><p>This legal notice is governed by Spanish law. For any dispute, the parties submit to the courts of Vitoria-Gasteiz, unless consumer-protection regulations establish another mandatory venue.</p>'''),
+ ("en","privacy"): ("Privacy policy", f'''<p>Last updated: 16 November 2026</p>
+<h2>1. Data controller</h2>{TITULAR_EN}
+<h2>2. What data we process and why</h2><p><strong>Booking form.</strong> Full name, organisation, email address, phone number (optional), type of performance, expected date and place, audience size, message and the language of the page. The purpose is to handle your request and send you a proposal.</p><p><strong>Email or WhatsApp.</strong> Name, address or phone number and the content of your message, in order to respond to your enquiry.</p><p>We do not build profiles or make automated decisions, and we do not subscribe you to any newsletter.</p>
+<h2>3. Legal basis</h2><p>Your consent (art. 6.1.a GDPR), given by ticking the form checkbox or by writing to us, and the application of pre-contractual measures at your request (art. 6.1.b GDPR). You may withdraw your consent at any time.</p>
+<h2>4. Recipients and international transfers</h2><p>We do not share your data with third parties except where legally required. We rely on providers acting as data processors: <strong>Netlify, Inc.</strong> (United States), hosting of the website and receipt of the forms; <strong>Google Ireland Limited</strong>, email service. If you choose to write to us on WhatsApp or visit Instagram or Facebook, the policy of <strong>Meta Platforms Ireland Ltd.</strong> applies; if you play a video, that of <strong>Google (YouTube)</strong> applies. Transfers to the United States are covered by the European Commission's standard contractual clauses or by the EU-US Data Privacy Framework.</p>
+<h2>5. YouTube videos and cookies</h2><p>This website does not use its own cookies or analytics tools. Videos are shown as an image, and the YouTube player (youtube-nocookie.com domain) only loads once you press «play»; from that moment on, YouTube may process data according to its own policy.</p>
+<h2>6. Retention period</h2><p>While your request is being handled and, afterwards, blocked for the legally applicable limitation periods.</p>
+<h2>7. Your rights</h2><p>You may exercise your rights of access, rectification, erasure, objection, restriction and portability by writing to <a href="mailto:{EMAIL}">{EMAIL}</a>. If you believe your rights have not been respected, you may lodge a complaint with the Spanish Data Protection Agency (www.aepd.es).</p>'''),
+ ("fr","legal"): ("Mentions légales", f'''<p>Dernière mise à jour : 16 novembre 2026</p>
+<h2>1. Données d'identification</h2><p>Conformément à l'article 10 de la loi espagnole 34/2002 sur les services de la société de l'information et le commerce électronique (LSSI-CE), il est porté à votre connaissance que ce site web appartient à :</p>{TITULAR_FR}
+<h2>2. Objet et conditions d'utilisation</h2><p>Ce site présente le projet musical Kimu Txalaparta et permet de demander des informations en vue de son booking. L'accès et l'utilisation du site confèrent la qualité d'utilisateur et impliquent l'acceptation des présentes mentions légales. L'utilisateur s'engage à faire un usage approprié des contenus, conformément à la loi, à la bonne foi et à l'ordre public.</p>
+<h2>3. Propriété intellectuelle et industrielle</h2><p>Les textes, photographies, vidéos, le design et les autres contenus de ce site appartiennent à Kimu Txalaparta, à {MUSUBI_LINK} ou à leurs auteurs respectifs, et sont utilisés avec l'autorisation requise. Leur reproduction, distribution, communication publique ou transformation sans autorisation expresse et écrite est interdite.</p>
+<h2>4. Responsabilité</h2><p>Tout est mis en œuvre pour que les informations soient exactes et à jour, sans toutefois garantir l'absence d'erreurs ni la disponibilité continue du site. Le site contient des liens vers des sites tiers (YouTube, Instagram, Spotify, Facebook, WhatsApp) dont le contenu n'est ni contrôlé ni garanti.</p>
+<h2>5. Protection des données et cookies</h2><p>Le traitement des données personnelles est régi par la <a href="/fr/politique-de-confidentialite/">politique de confidentialité</a>. Ce site n'installe pas de cookies propres ni d'analyse.</p>
+<h2>6. Droit applicable et juridiction</h2><p>Les présentes mentions légales sont régies par le droit espagnol. Pour tout litige, les parties se soumettent aux tribunaux de Vitoria-Gasteiz, sauf si la réglementation relative aux consommateurs établit un autre for impératif.</p>'''),
+ ("fr","privacy"): ("Politique de confidentialité", f'''<p>Dernière mise à jour : 16 novembre 2026</p>
+<h2>1. Responsable du traitement</h2>{TITULAR_FR}
+<h2>2. Quelles données nous traitons et pourquoi</h2><p><strong>Formulaire de booking.</strong> Nom et prénom, structure, adresse e-mail, téléphone (facultatif), type de prestation, date et lieu prévus, jauge, message et langue de la page. La finalité est de traiter votre demande et de vous envoyer une proposition.</p><p><strong>E-mail ou WhatsApp.</strong> Nom, adresse ou téléphone et le contenu de votre message, afin de répondre à votre demande.</p><p>Nous n'établissons pas de profils et ne prenons pas de décisions automatisées, et nous ne vous inscrivons à aucune newsletter.</p>
+<h2>3. Base juridique</h2><p>Votre consentement (art. 6.1.a RGPD), que vous donnez en cochant la case du formulaire ou en nous écrivant, et l'application de mesures précontractuelles à votre demande (art. 6.1.b RGPD). Vous pouvez retirer votre consentement à tout moment.</p>
+<h2>4. Destinataires et transferts internationaux</h2><p>Nous ne cédons pas vos données à des tiers, sauf obligation légale. Nous faisons appel à des prestataires agissant en tant que sous-traitants : <strong>Netlify, Inc.</strong> (États-Unis), hébergement du site et réception des formulaires ; <strong>Google Ireland Limited</strong>, service de messagerie. Si vous choisissez de nous écrire sur WhatsApp ou de visiter Instagram ou Facebook, la politique de <strong>Meta Platforms Ireland Ltd.</strong> s'applique ; si vous lisez une vidéo, celle de <strong>Google (YouTube)</strong>. Les transferts vers les États-Unis s'appuient sur les clauses contractuelles types de la Commission européenne ou sur le cadre de protection des données UE-États-Unis.</p>
+<h2>5. Vidéos YouTube et cookies</h2><p>Ce site n'utilise pas de cookies propres ni d'outils d'analyse. Les vidéos sont affichées sous forme d'image et le lecteur YouTube (domaine youtube-nocookie.com) ne se charge que lorsque vous appuyez sur « lecture » ; à partir de ce moment, YouTube peut traiter des données selon sa propre politique.</p>
+<h2>6. Durée de conservation</h2><p>Pendant le traitement de votre demande puis, ensuite, en l'état bloqué pendant les délais légaux de prescription.</p>
+<h2>7. Vos droits</h2><p>Vous pouvez exercer vos droits d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité en écrivant à <a href="mailto:{EMAIL}">{EMAIL}</a>. Si vous estimez qu'ils n'ont pas été respectés, vous pouvez déposer une réclamation auprès de l'Agence espagnole de protection des données (www.aepd.es).</p>'''),
 }
 
 # ── Inmersión Cultural (pestaña propia) ──────────────────────────
-INMERSION_PATH = {"es": "/inmersion-kultural-txalaparta-euskadi/", "eu": "/eu/murgiltze-kulturala-txalaparta-euskadin/"}
+INMERSION_PATH = {
+ "es": "/inmersion-kultural-txalaparta-euskadi/",
+ "eu": "/eu/murgiltze-kulturala-txalaparta-euskadin/",
+ "en": "/en/cultural-immersion-txalaparta-basque-country/",
+ "fr": "/fr/immersion-culturelle-txalaparta-pays-basque/",
+}
 
 INMERSION = {
  "es": {
@@ -597,12 +825,76 @@ INMERSION = {
   "cta_note": "Esperientzia hau eta Euskadiko beste turismo-kultur esperientzia batzuk Musubigara®-k kudeatzen ditu, kultur kudeaketako eta turismo esperientzialeko aholkularitzak.",
   "cta_label": "Kontratatu", "cta_href": "/eu/#contacto",
  },
+ "en": {
+  "title": "Txalaparta Cultural Immersion in the Basque Country | Kimu Txalaparta",
+  "desc": "Cultural immersion with txalaparta in the Basque Country: an immersive concert and a local-product tasting in cider houses, txokos and Basque landmarks.",
+  "more": "Discover the experience",
+  "kicker": "Experiential and sustainable tourism",
+  "h1": "Cultural Immersion with Kimu Txalaparta: ancestral music and Basque gastronomy in a single experience",
+  "lead": "Kimu Txalaparta offers a cultural immersion experience in the Basque Country that brings together two of its great heritages: the txalaparta, one of its oldest and most singular percussion instruments, and an internationally recognised gastronomy. In a single format, visitors attend a live immersive concert and take part in a local-product tasting, at emblematic sites across the Basque landscape.",
+  "facts": [("45-60′","Duration"),("2","Instruments: wood and stone"),("100%","Acoustic format"),("3","Local drinks")],
+  "s1_h": "One experience, two heritages",
+  "s1_p": "Cultural Immersion traces the remarkable evolution of the txalaparta, one of the most emblematic instruments for spreading Basque culture and music: from its traditional forms, kept alive by the families who preserved this tradition since the early 1960s, to the complex contemporary compositions of Kimu Txalaparta. With wood and stone as its sound source, the audience experiences up close the powerful rhythms, harmonies and melodies that carry it into a genuine world of sound. It is an experiential, sustainable tourism proposal —lasting between 45 and 60 minutes, 100% acoustic, with a limited audience— with a strong historical link to the culture of the farmstead and of cider and wine. The performance is rounded off with a tasting of a local drink, bringing together in a single experience two great Basque heritages: the musical tradition and the culinary tradition —and innovation.",
+  "venues_h": "Emblematic venues of the Basque Country",
+  "venues_lead": "The experience takes place in venues with their own identity, chosen to reinforce the authenticity of the encounter:",
+  "venues": ["Sagardotegis (traditional cider houses)","Restaurants serving traditional Basque cuisine","Txokos (gastronomic societies)","Museums and cultural spaces","Other sites of tourist and heritage interest"],
+  "pairing_h": "Pairing with local produce",
+  "pairing_lead": "During the concert, the audience enjoys a tasting adapted to the territory where the experience takes place:",
+  "pairing": [("Sagardoa","natural Basque cider: emblem of the cider-house culture and a historic companion of the txalaparta."),
+              ("Txakoli","in Biscay and Gipuzkoa, the young, fresh, Atlantic white wine of the Basque coast."),
+              ("Rioja Alavesa wine","in the experiences held in Álava, a land of wineries and vineyards with a centuries-old tradition.")],
+  "pairing_note": "In this way, each session becomes a sensory journey through the territory: the sound of the wood and the taste of the local produce merge into a single story.",
+  "photo_alt": "Cider being poured into a glass, Basque cider-house culture",
+  "photo_cap": "The sagardotegi, cradle of natural Basque cider",
+  "audience_h": "Who is it for?",
+  "audience_lead": "Cultural Immersion is designed for audiences seeking authentic, high-quality experiences:",
+  "audience": ["Domestic and international travellers who want to discover Basque culture beyond the conventional.","Visitors who have never encountered the txalaparta and want a memorable first contact with it.","Lovers of gastronomy and wine tourism interested in quality local produce.","Travel agencies, tour operators, event organisers and companies looking for distinctive activities for groups and incentive trips."],
+  "format_h": "Format of the experience",
+  "format": [("Duration","45-60 minutes"),("Content","Live immersive txalaparta concert and a local-drink tasting"),("Location","Emblematic Basque venues: cider houses, traditional restaurants, txokos, museums and other tourist sites"),("Tasting product","Cider, txakoli or Rioja Alavesa wine, depending on the territory")],
+  "why_h": "Why experience Cultural Immersion",
+  "why_p": "Because it brings together, in a single experience, two of the great assets the Basque Country offers the world: its intangible musical heritage and its gastronomic culture. An authentic, close and different proposal that places the visitor at the heart of Basque identity, strengthens the territory's tourist appeal and turns every trip into a memory that is hard to forget.",
+  "cta_p": "Want to bring Cultural Immersion to your programme, event or venue? Get in touch with Kimu Txalaparta and we will design the experience together.",
+  "cta_note": "This and other cultural-tourism experiences in the Basque Country are managed by Musubigara®, a cultural management and experiential tourism consultancy.",
+  "cta_label": "Book us", "cta_href": "/en/#contacto",
+ },
+ "fr": {
+  "title": "Immersion Culturelle Txalaparta au Pays Basque | Kimu Txalaparta",
+  "desc": "Immersion culturelle avec la txalaparta au Pays Basque : concert immersif et dégustation de produits locaux dans des cidreries, txokos et lieux emblématiques basques.",
+  "more": "Découvrir l'expérience",
+  "kicker": "Tourisme expérientiel et durable",
+  "h1": "Immersion Culturelle avec Kimu Txalaparta : musique ancestrale et gastronomie basque en une expérience unique",
+  "lead": "Kimu Txalaparta propose une expérience d'immersion culturelle au Pays Basque qui réunit deux de ses grands patrimoines : la txalaparta, l'un de ses instruments de percussion les plus anciens et les plus singuliers, et une gastronomie reconnue internationalement. En un seul format, le visiteur assiste à un concert immersif en direct et participe à une dégustation de produit local, dans des lieux emblématiques de la géographie basque.",
+  "facts": [("45-60′","Durée"),("2","Instruments : bois et pierre"),("100%","Format acoustique"),("3","Boissons du terroir")],
+  "s1_h": "Une expérience, deux patrimoines",
+  "s1_p": "L'Immersion Culturelle retrace le parcours remarquable de la txalaparta, l'un des instruments les plus emblématiques de la diffusion de la culture et de la musique basques : de ses formes traditionnelles, maintenues par les familles qui ont préservé cette tradition depuis le début des années 1960, jusqu'aux compositions contemporaines complexes de Kimu Txalaparta. Avec le bois et la pierre comme source sonore, le public vit de près des rythmes, harmonies et mélodies puissants qui le transportent dans un véritable univers sonore. C'est une proposition de tourisme expérientiel et durable —de 45 à 60 minutes, format 100 % acoustique et jauge réduite— avec un lien historique fort avec la culture du caserío et du cidre ou du vin. La prestation se termine par une dégustation de boisson locale, réunissant dans une même expérience deux grands patrimoines basques : la tradition musicale et la tradition —et l'innovation— culinaire.",
+  "venues_h": "Lieux emblématiques du Pays Basque",
+  "venues_lead": "L'expérience se déroule dans des lieux à l'identité propre, choisis pour renforcer l'authenticité de la rencontre :",
+  "venues": ["Sagardotegis (cidreries traditionnelles)","Restaurants de cuisine traditionnelle basque","Txokos (sociétés gastronomiques)","Musées et espaces culturels","Autres lieux d'intérêt touristique et patrimonial"],
+  "pairing_h": "Accord avec les produits du terroir",
+  "pairing_lead": "Pendant le concert, le public profite d'une dégustation adaptée au territoire où se déroule l'expérience :",
+  "pairing": [("Sagardoa","cidre naturel basque : emblème de la culture de la cidrerie et compagnon historique de la txalaparta."),
+              ("Txakoli","en Biscaye et au Gipuzkoa, le vin blanc jeune, frais et atlantique de la côte basque."),
+              ("Vin de Rioja Alavesa","dans les expériences organisées en Álava, terre de domaines viticoles à la tradition séculaire.")],
+  "pairing_note": "Ainsi, chaque séance devient un voyage sensoriel à travers le territoire : le son du bois et la saveur du produit local se fondent dans un même récit.",
+  "photo_alt": "Cidre versé dans un verre, culture de la cidrerie basque",
+  "photo_cap": "La sagardotegi, berceau du cidre naturel basque",
+  "audience_h": "À qui s'adresse-t-elle ?",
+  "audience_lead": "L'Immersion Culturelle est conçue pour un public en quête d'expériences authentiques et de qualité :",
+  "audience": ["Tourisme national et international souhaitant découvrir la culture basque au-delà du conventionnel.","Visiteurs qui ne connaissent pas la txalaparta et veulent vivre avec elle un premier contact mémorable.","Amateurs de gastronomie et d'œnotourisme intéressés par le produit local de qualité.","Agences de voyages, tour-opérateurs, organisateurs d'événements et entreprises à la recherche d'activités différenciantes pour groupes et voyages de motivation.",],
+  "format_h": "Format de l'expérience",
+  "format": [("Durée","45-60 minutes"),("Contenu","Concert immersif de txalaparta en direct et dégustation de boisson locale"),("Lieu","Lieux emblématiques du Pays Basque : cidreries, restaurants traditionnels, txokos, musées et autres sites touristiques"),("Produit dégusté","Cidre, txakoli ou vin de Rioja Alavesa, selon le territoire")],
+  "why_h": "Pourquoi vivre l'Immersion Culturelle",
+  "why_p": "Parce qu'elle condense en une seule expérience deux des grandes références que le Pays Basque offre au monde : son patrimoine musical immatériel et sa culture gastronomique. Une proposition authentique, proche et différente, qui place le visiteur au cœur de l'identité basque, renforce l'attrait touristique du territoire et transforme chaque voyage en un souvenir difficile à oublier.",
+  "cta_p": "Vous souhaitez intégrer l'Immersion Culturelle à votre programme, votre événement ou votre établissement ? Contactez Kimu Txalaparta et nous concevrons ensemble l'expérience.",
+  "cta_note": "Cette expérience et d'autres expériences touristico-culturelles au Pays Basque sont gérées par Musubigara®, conseil en gestion culturelle et tourisme expérientiel.",
+  "cta_label": "Nous engager", "cta_href": "/fr/#contacto",
+ },
 }
 
 def inmersion_page(lang):
     t = T[lang]
     m = INMERSION[lang]
-    es_p, eu_p = INMERSION_PATH["es"], INMERSION_PATH["eu"]
+    imm_paths = {l: INMERSION_PATH[l] for l in LANGS}
     path = INMERSION_PATH[lang]
     home_p = t["path"]
 
@@ -612,8 +904,8 @@ def inmersion_page(lang):
     audience = "".join(f'<article class="card reveal" style="--d:{.06*i}s"><span class="n">[{i+1:02d}]</span><p>{e(a)}</p></article>' for i,a in enumerate(m["audience"]))
     fmt = "".join(f'<div class="reveal" style="--d:{.06*i}s"><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for i,(a,b) in enumerate(m["format"]))
 
-    out = [head(t, m["title"], m["desc"], path, es_p, eu_p, jsonld_inmersion(lang)), "<body>",
-           topbar(t, home_p, es_p, eu_p, home_p),
+    out = [head(t, m["title"], m["desc"], path, imm_paths, jsonld_inmersion(lang)), "<body>",
+           topbar(t, home_p, imm_paths, home_p),
            '<main id="main">']
 
     # Portada de la página
@@ -679,11 +971,11 @@ def inmersion_page(lang):
     out.append(footer(t))
     return "\n".join(out)
 
-def simple_page(lang, title, body, path, alt_es, alt_eu, noindex=False):
+def simple_page(lang, title, body, path, alt_paths, noindex=False):
     t = T[lang]
     home_p = t["path"]
-    out = [head(t, f"{title} · Kimu Txalaparta", t["desc"], path, alt_es, alt_eu, noindex=noindex), "<body>",
-           topbar(t, home_p, alt_es, alt_eu, home_p),
+    out = [head(t, f"{title} · Kimu Txalaparta", t["desc"], path, alt_paths, noindex=noindex), "<body>",
+           topbar(t, home_p, alt_paths, home_p),
            f'<main id="main" class="legal"><h1>{e(title)}</h1>{body}<p style="margin-top:40px"><a class="btn" href="{home_p}">{t["back"]}</a></p></main>',
            footer(t)]
     return "\n".join(out)
@@ -696,43 +988,54 @@ def write(rel, content):
     p.write_text(content, encoding="utf-8")
 
 def main():
-    write("/", home("es"))
-    write("/eu/", home("eu"))
-    write(INMERSION_PATH["es"], inmersion_page("es"))
-    write(INMERSION_PATH["eu"], inmersion_page("eu"))
-    pairs = {"legal": ("/aviso-legal/", "/eu/lege-oharra/"), "privacy": ("/privacidad/", "/eu/pribatutasun-politika/")}
-    for kind,(pes,peu) in pairs.items():
-        for lang, path in (("es",pes),("eu",peu)):
-            title, body = LEGAL[(lang,kind)]
-            write(path, simple_page(lang, title, body, path, pes, peu))
-    for lang, path in (("es","/gracias/"),("eu","/eu/eskerrik-asko/")):
+    home_paths = {l: T[l]["path"] for l in LANGS}
+    imm_paths = {l: INMERSION_PATH[l] for l in LANGS}
+    for lang in LANGS:
+        write(T[lang]["path"], home(lang))
+        write(INMERSION_PATH[lang], inmersion_page(lang))
+
+    legal_paths = {l: T[l]["legal_path"] for l in LANGS}
+    privacy_paths = {l: T[l]["privacy_path"] for l in LANGS}
+    for kind, paths in (("legal", legal_paths), ("privacy", privacy_paths)):
+        for lang in LANGS:
+            title, body = LEGAL[(lang, kind)]
+            write(paths[lang], simple_page(lang, title, body, paths[lang], paths))
+
+    thanks_paths = {l: T[l]["thanks_path"] for l in LANGS}
+    for lang in LANGS:
         t = T[lang]
-        write(path, simple_page(lang, t["thanks_h"], f"<p>{e(t['thanks_p'])}</p>", path, "/gracias/", "/eu/eskerrik-asko/", noindex=True))
-    t = T["es"]
-    write("/404.html", simple_page("es", t["nf_h"], f"<p>{e(t['nf_p'])}</p><p lang=\"eu\">{e(T['eu']['nf_p'])}</p>", "/404.html", "/", "/eu/", noindex=True))
+        write(thanks_paths[lang], simple_page(lang, t["thanks_h"], f"<p>{e(t['thanks_p'])}</p>", thanks_paths[lang], thanks_paths, noindex=True))
+
+    nf_body = "".join(f'<p lang="{l}">{e(T[l]["nf_p"])}</p>' for l in LANGS)
+    write("/404.html", simple_page("es", T["es"]["nf_h"], nf_body, "/404.html", home_paths, noindex=True))
+
     # sitemap + robots
-    urls = [("/","/eu/"),(INMERSION_PATH["es"],INMERSION_PATH["eu"]),("/aviso-legal/","/eu/lege-oharra/"),("/privacidad/","/eu/pribatutasun-politika/")]
+    page_groups = [home_paths, imm_paths, legal_paths, privacy_paths]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for es_u, eu_u in urls:
-        for u in (es_u, eu_u):
-            sm.append(f'<url><loc>{BASE}{u}</loc><lastmod>{TODAY}</lastmod>'
-                      f'<xhtml:link rel="alternate" hreflang="es" href="{BASE}{es_u}"/><xhtml:link rel="alternate" hreflang="eu" href="{BASE}{eu_u}"/>'
-                      f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{es_u}"/></url>')
+    for paths in page_groups:
+        alt_links = "".join(f'<xhtml:link rel="alternate" hreflang="{lang}" href="{BASE}{paths[lang]}"/>' for lang in LANGS)
+        for lang in LANGS:
+            sm.append(f'<url><loc>{BASE}{paths[lang]}</loc><lastmod>{TODAY}</lastmod>'
+                      f'{alt_links}<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{paths["es"]}"/></url>')
     sm.append("</urlset>")
     write("/sitemap.xml", "\n".join(sm))
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
     # llms.txt
     llms = f'''# Kimu Txalaparta
 
-> Kimu Txalaparta es un grupo de Donostia (Euskadi, Euskal Herria) que toca la txalaparta de madera y de piedra: conciertos, inmersión txalaparta (inmersión cultural) y actuaciones didácticas para ayuntamientos, instituciones, festivales, asociaciones y agentes culturales, en euskera y castellano. Referencia en txalaparta Euskadi.
+> Kimu Txalaparta es un grupo de Donostia (Euskadi, Euskal Herria) que toca la txalaparta de madera y de piedra: conciertos, inmersión txalaparta (inmersión cultural) y actuaciones didácticas para ayuntamientos, instituciones, festivales, asociaciones y agentes culturales, en euskera, castellano, inglés y francés. Referencia en txalaparta Euskadi.
 
 La gestión cultural y la contratación de Kimu Txalaparta corren a cargo de [Musubigara®]({MUSUBI}), consultoría de gestión cultural con sede en Vitoria-Gasteiz (Euskadi) especializada en representación y contratación de proyectos artísticos y culturales.
 
 ## Páginas
 - [Web (castellano)]({BASE}/): txalaparta Euskadi — propuesta artística, biografía, multimedia, colaboraciones y contacto.
 - [Webgunea (euskara)]({BASE}/eu/): orrialde bera euskaraz.
+- [Website (English)]({BASE}/en/): the same page in English.
+- [Site web (français)]({BASE}/fr/) : la même page en français.
 - [Inmersión Cultural / Inmersión Txalaparta]({BASE}{INMERSION_PATH["es"]}): concierto inmersivo de txalaparta con cata de producto local (sidra, txakoli o vino de Rioja Alavesa) en sagardotegis, txokos y enclaves de Euskadi.
 - [Murgiltze Kulturala]({BASE}{INMERSION_PATH["eu"]}): aurrekoa euskaraz.
+- [Cultural Immersion]({BASE}{INMERSION_PATH["en"]}): the same experience in English.
+- [Immersion Culturelle]({BASE}{INMERSION_PATH["fr"]}) : la même expérience en français.
 
 ## Términos clave
 txalaparta, txalaparta Euskadi, inmersión txalaparta, Kimu Txalaparta.
