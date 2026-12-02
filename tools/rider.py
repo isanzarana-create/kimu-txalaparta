@@ -32,6 +32,22 @@ TXT = {
    ("Agertokia", "Bi txalapartak (zurezkoa eta harrizkoa) muntatzeko gainazal laua eta egonkorra. Gutxieneko neurriak, muntaketa-denbora eta argi-beharrak: antolakuntzarekin baieztatzeko."),
   ],
   "contact": "Kudeaketa eta kontratazioa: Musubigara® · ignacio@musubigara.org · +34 620 463 558"},
+ "en": {"t": "Technical rider", "sub": "Wooden and stone txalaparta",
+  "blocks": [
+   ("01 · Acoustic format (up to 100 people)", "Format planned for the cultural-immersion project. The wooden and stone txalaparta carry plenty of volume on their own, so in medium-sized venues with fewer than 100 people no sound reinforcement is needed."),
+   ("02 · Sound-reinforced format (over 100 people)", "In large venues or outdoors (festivals, etc.), with an audience of more than 100 people, sound reinforcement is recommended."),
+   ("Sound equipment", "• 6 Shure SM57 microphones (or equivalent)<br/>• 6 low microphone stands (one for introductions)<br/>• 2 stage monitors"),
+   ("Stage", "A flat, stable surface to set up both txalapartas (wood and stone). Minimum dimensions, set-up time and lighting needs: to be confirmed with the organiser."),
+  ],
+  "contact": "Management and booking: Musubigara® · ignacio@musubigara.org · +34 620 463 558"},
+ "fr": {"t": "Fiche technique", "sub": "Txalaparta en bois et en pierre",
+  "blocks": [
+   ("01 · Format acoustique (jusqu'à 100 personnes)", "Format prévu pour le projet d'immersion culturelle. La txalaparta en bois et en pierre porte déjà beaucoup de décibels ; dans les salles moyennes accueillant moins de 100 personnes, aucune sonorisation n'est donc nécessaire."),
+   ("02 · Format sonorisé (plus de 100 personnes)", "Dans les grandes salles ou en extérieur (festivals, etc.), avec une jauge de plus de 100 personnes, il est préférable de sonoriser."),
+   ("Matériel son", "• 6 microphones Shure SM57 (ou équivalents)<br/>• 6 pieds de micro bas (dont un pour les présentations)<br/>• 2 retours de scène"),
+   ("Scène", "Surface plane et stable pour installer les deux txalapartas (bois et pierre). Dimensions minimales, temps de montage et besoins en éclairage : à confirmer avec l'organisateur."),
+  ],
+  "contact": "Gestion et booking : Musubigara® · ignacio@musubigara.org · +34 620 463 558"},
 }
 for lang, d in TXT.items():
     W, H = A4

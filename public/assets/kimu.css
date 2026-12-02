@@ -80,6 +80,7 @@ main{display:block}
 .card{border:1px solid var(--ink);background:var(--bg);padding:clamp(14px,1.8vw,22px);font-size:13px;position:relative}
 .card h3{font-family:var(--sans);font-weight:600;font-size:clamp(20px,1.9vw,26px);letter-spacing:-.02em;line-height:1.05;margin:0 0 10px}
 .card p{margin:0}
+.card p + p{margin-top:10px}
 .feat-badge{display:inline-flex;align-items:center;gap:6px;background:var(--paper);color:var(--ink);font-family:var(--mono);font-size:10.5px;
   text-transform:uppercase;letter-spacing:.05em;padding:4px 10px;margin:0 0 14px}
 .feat-badge svg{width:13px;height:13px}

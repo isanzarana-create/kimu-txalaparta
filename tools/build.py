@@ -76,6 +76,10 @@ T = {
  "kimu_box": "Somos Kimu Txalaparta: un grupo de Gipuzkoa que toca un instrumento peculiar de la cultura vasca —en madera y en piedra— y lo lleva más allá de la sidrería: a escenarios, festivales, plazas y cuevas.",
  "kimu_who": "La txalaparta se toca entre dos o tres músicos: se basa en una alternancia rítmica y un diálogo que se construye en directo. Nosotros partimos de ese diálogo tradicional, y lo abrimos a la melodía, a la creación propia y al encuentro con otras músicas.",
  "offer_show_label": "Espectáculo",
+ "offer_show_desc": [
+  "Kimu Berriak hace un recorrido por el espectacular desarrollo que ha tenido la txalaparta, desde sus formas tradicionales, mantenidas por las familias que conservaron la tradición a principios de la década de los 60, hasta las complejas composiciones contemporáneas. Tomando como fuente sonora maderas, piedras, silestones y metal, intercalaremos variados ritmos, armonías y melodías.",
+  "El espectador no quedará indiferente ante la fuerza de la muestra musical que desplegamos sobre el escenario. Contemplará una selección de obras tradicionales y de composición propia. Las potentes bases rítmicas de la madera y las cristalinas melodías y armonías de nuestras piedras sonoras lo transportarán a un mundo sonoro mágico.",
+ ],
  "offers_k": "¿Qué ofrecemos?",
  "offer_featured": "Proyecto Novedoso",
  "offers": [
@@ -168,6 +172,10 @@ T = {
  "kimu_box": "Kimu Txalaparta gara: Gipuzkoako talde bat, euskal kulturako musika-tresna berezi bat jotzen duena —zurezkoa eta harrizkoa— eta sagardotegitik haratago eramaten duena: agertokietara, jaialdietara, plazetara eta kobazuloetara.",
  "kimu_who": "Txalaparta bi edo hiru musikariren artean jotzen da: erritmo-txandaketan eta zuzenean eraikitzen den elkarrizketan oinarritzen da. Guk elkarrizketa tradizional horretatik abiatuta, melodiara, sorkuntza propiora eta beste musika batzuekiko topaketara zabaltzen dugu.",
  "offer_show_label": "Ikuskizuna",
+ "offer_show_desc": [
+  "Kimu Berriak ikuskizunak txalapartak izan duen garapen ikusgarriaren errepasoa egiten du: 60ko hamarkadaren hasieran tradizioa bizirik mantendu zuten familien forma tradizionaletatik, gaur egungo konposizio konplexuetaraino. Soinu-iturri gisa zura, harria, silestonea eta metala hartuta, erritmo, harmonia eta melodia askotarikoak tartekatuko ditugu.",
+  "Ikusleak ez du inor axolagabe utziko agertokian zabaltzen dugun erakustaldi musikalaren indarrak. Lan tradizionalen eta sorkuntza propioko lanen bilduma bat ikusiko du. Zuraren erritmo-base indartsuek eta gure harri soinudunen melodia eta harmonia kristalinoek Mundu Soinudun Magiko batera eramango dute.",
+ ],
  "offers_k": "Zer eskaintzen dugu?",
  "offer_featured": "Proiektu Berritzailea",
  "offers": [
@@ -257,6 +265,10 @@ T = {
  "offers_k": "What do we offer?",
  "offer_featured": "Novel Project",
  "offer_show_label": "Show",
+ "offer_show_desc": [
+  "Kimu Berriak traces the remarkable development of the txalaparta, from its traditional forms, kept alive by the families who preserved the tradition in the early 1960s, to today's complex contemporary compositions. Using wood, stone, engineered stone and metal as our sound sources, we weave together a variety of rhythms, harmonies and melodies.",
+  "Audiences will not remain indifferent to the power of the musical display we unfold on stage. They will witness a selection of traditional pieces alongside our own compositions. The powerful rhythmic foundations of the wood and the crystalline melodies and harmonies of our stone instruments will carry them into a magical world of sound.",
+ ],
  "offers": [
   ("Concert", "Our own and traditional repertoire for stages, festivals and local celebrations. For more than 100 people, with simple sound reinforcement."),
   ("Cultural immersion", "Sustainable tourism, 100% acoustic, for fewer than 100 people: experience the txalaparta, an emblematic instrument of Basque culture, up close."),
@@ -344,6 +356,10 @@ T = {
  "offers_k": "Que proposons-nous ?",
  "offer_featured": "Projet Novateur",
  "offer_show_label": "Spectacle",
+ "offer_show_desc": [
+  "Kimu Berriak retrace le parcours remarquable qu'a connu la txalaparta, de ses formes traditionnelles, préservées par les familles qui ont conservé cette tradition au début des années 1960, jusqu'aux compositions contemporaines les plus complexes. En prenant pour sources sonores le bois, la pierre, la pierre composite et le métal, nous entrelaçons des rythmes, des harmonies et des mélodies variés.",
+  "Le spectateur ne restera pas indifférent face à la force du spectacle musical que nous déployons sur scène. Il découvrira une sélection d'œuvres traditionnelles et de compositions propres. Les puissantes bases rythmiques du bois et les mélodies et harmonies cristallines de nos pierres sonores l'emporteront dans un monde sonore magique.",
+ ],
  "offers": [
   ("Concert", "Répertoire propre et traditionnel pour scènes, festivals et fêtes locales. Pour plus de 100 personnes, avec une sonorisation simple."),
   ("Immersion culturelle", "Tourisme durable et 100 % acoustique, pour moins de 100 personnes : vivez de près la txalaparta, instrument emblématique de la culture basque."),
@@ -584,10 +600,12 @@ def home(lang):
     offer_parts = []
     for n,(i,(h,p)) in enumerate(((i,o) for i,o in enumerate(t["offers"],1) if i != feat_idx), 1):
         if i == 1:
-            cls, show_tag = "card reveal card-highlight", f'<p class="show-tag">{e(t["offer_show_label"])}: «{SHOW_NAME}»</p>'
+            cls = "card reveal card-highlight"
+            show_tag = f'<p class="show-tag">{e(t["offer_show_label"])}: «{SHOW_NAME}»</p>'
+            desc_html = "".join(f"<p>{e(d)}</p>" for d in t["offer_show_desc"])
         else:
-            cls, show_tag = "card reveal", ""
-        offer_parts.append(f'<article class="{cls}" style="--d:{.05*n}s"><span class="n">[0{n}]</span><h3>{e(h)}</h3>{show_tag}<p>{e(p)}</p></article>')
+            cls, show_tag, desc_html = "card reveal", "", f"<p>{e(p)}</p>"
+        offer_parts.append(f'<article class="{cls}" style="--d:{.05*n}s"><span class="n">[0{n}]</span><h3>{e(h)}</h3>{show_tag}{desc_html}</article>')
     offers = "".join(offer_parts)
     why = "".join(f"<li>{e(w).replace('Musubigara®','<a href=\"'+MUSUBI+'\" target=\"_blank\" rel=\"noopener\">Musubigara®</a>')}</li>" for w in t["why"])
     out.append(f'''<details class="sec acc" id="kimu" open>
@@ -611,7 +629,7 @@ def home(lang):
     # 03
     spec = "".join(f"<div><dt>{e(a)}</dt><dd>{b}</dd></div>" for a,b in t["spec"])
     instr = "".join(f'<article><img src="/img/{img}.webp" width="960" height="540" alt="{e(alt)}" loading="lazy"><div class="in"><h3>{e(h)}</h3><p>{e(p)}</p></div></article>' for img,h,p,alt in t["instr"])
-    rider_pdf = f"/descargas/kimu-txalaparta-rider-{lang}.pdf" if lang in ("es", "eu") else "/descargas/kimu-txalaparta-rider-es.pdf"
+    rider_pdf = f"/descargas/kimu-txalaparta-rider-{lang}.pdf"
     out.append(f'''<details class="sec acc" id="propuesta" open>
 <summary><h2 class="sec-h" id="prop-t"><span class="idx">[03]</span>{t["prop_h"]}</h2></summary>
 <div class="acc-body">
