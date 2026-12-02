@@ -129,12 +129,13 @@ summary:focus-visible{outline:3px solid var(--wood);outline-offset:2px}
    completa, apilado desde arriba (sin centrar), para que los botones
    siempre queden visibles y la foto quede fuera, exigiendo scroll. */
 .hero-fold{display:flex;flex-direction:column;min-height:100svh}
-.hero-land{grid-template-rows:auto;padding:clamp(48px,7vw,88px) 0 clamp(32px,4.5vw,56px)}
+.hero-land{grid-template-rows:auto;padding:clamp(76px,10vw,136px) 0 clamp(32px,4.5vw,56px)}
 .hero-box{grid-column:2 / span 4;margin-top:0;align-self:start}
-.hero-side{grid-column:6 / span 2;margin-top:0;font-size:12.5px;border:1px solid var(--ink);background:var(--paper);padding:16px;display:flex;flex-direction:column;justify-content:center}
+.hero-side{grid-column:6 / span 2;margin-top:clamp(32px,4.5vw,64px);font-size:12.5px;border:1px solid var(--ink);background:var(--paper);padding:16px;display:flex;flex-direction:column;justify-content:center;align-self:start}
 .hero-side p{margin:0 0 12px}
 .hero-side p:last-child{margin-bottom:0}
 .hero-ctas{grid-column:2 / span 4;margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.hero-ctas .btn{font-size:14px;padding:14px 20px}
 .hero-fold .ticker{margin-top:auto}
 .hero-photo{grid-template-rows:auto}
 .hero-img{grid-column:2 / span 7;margin-top:0;position:relative}
