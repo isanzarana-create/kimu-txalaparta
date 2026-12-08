@@ -5,12 +5,13 @@ Uso:  python3 tools/build.py
 Todo el contenido está en el diccionario T (una entrada por idioma).
 Lo marcado con tbd("...") se ve en la web con borde discontinuo: es contenido pendiente.
 """
-import json, html, os, pathlib, datetime
+import json, html, os, pathlib, datetime, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
 BASE = "https://kimutxalaparta.org"
 TODAY = datetime.date.today().isoformat()
+CHANGED_PATHS = set()  # rutas cuyo contenido generado difiere del ya publicado (para lastmod real)
 
 EMAIL = "ignacio@musubigara.org"
 WA_NUM = "34620463558"
@@ -1004,8 +1005,24 @@ def write(rel, content):
     p = PUB / rel.lstrip("/")
     if rel.endswith("/"):
         p = p / "index.html"
+    previous = p.read_text(encoding="utf-8") if p.exists() else None
+    if previous != content:
+        CHANGED_PATHS.add(rel)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(content, encoding="utf-8")
+
+def previous_lastmods():
+    """Lee el sitemap.xml ya publicado (antes de regenerarlo) para conservar el lastmod
+    real de las páginas cuyo contenido no ha cambiado en este build."""
+    sm_path = PUB / "sitemap.xml"
+    if not sm_path.exists():
+        return {}
+    text = sm_path.read_text(encoding="utf-8")
+    out = {}
+    for m in re.finditer(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', text):
+        loc, lastmod = m.groups()
+        out[loc.replace(BASE, "", 1)] = lastmod
+    return out
 
 def main():
     home_paths = {l: T[l]["path"] for l in LANGS}
@@ -1030,12 +1047,19 @@ def main():
     write("/404.html", simple_page("es", T["es"]["nf_h"], nf_body, "/404.html", home_paths, noindex=True))
 
     # sitemap + robots
+    # lastmod real por página: TODAY solo si el contenido generado cambió de verdad en
+    # este build; si no, se conserva el lastmod que ya tenía publicado (evita que Google
+    # acabe ignorando la señal de lastmod por verla repetirse igual en todas las URLs
+    # en cada despliegue, aunque no todas hayan cambiado).
+    old_lastmods = previous_lastmods()
     page_groups = [home_paths, imm_paths, legal_paths, privacy_paths]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for paths in page_groups:
         alt_links = "".join(f'<xhtml:link rel="alternate" hreflang="{lang}" href="{BASE}{paths[lang]}"/>' for lang in LANGS)
         for lang in LANGS:
-            sm.append(f'<url><loc>{BASE}{paths[lang]}</loc><lastmod>{TODAY}</lastmod>'
+            rel = paths[lang]
+            lastmod = TODAY if rel in CHANGED_PATHS else old_lastmods.get(rel, TODAY)
+            sm.append(f'<url><loc>{BASE}{rel}</loc><lastmod>{lastmod}</lastmod>'
                       f'{alt_links}<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{paths["es"]}"/></url>')
     sm.append("</urlset>")
     write("/sitemap.xml", "\n".join(sm))
