@@ -9,6 +9,10 @@
     var setOpen = function (open) {
       btn.setAttribute("aria-expanded", open ? "true" : "false");
       btn.setAttribute("aria-label", open ? btn.dataset.close : btn.dataset.open);
+      if (open) {
+        var b = document.querySelector(".bar");
+        if (b) panel.style.setProperty("--bar-bottom", Math.max(0, Math.round(b.getBoundingClientRect().bottom)) + "px");
+      }
       panel.classList.toggle("open", open);
       document.documentElement.style.overflow = open ? "hidden" : "";
     };

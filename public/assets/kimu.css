@@ -59,14 +59,32 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .bar{gap:12px}
   .bar .brand-mini{opacity:1}
   .bar .nav,.bar .lang,.bar .social{display:none}
-  .panel{display:none;position:fixed;inset:0;top:auto;bottom:0;height:calc(100dvh - 58px);background:var(--ink);color:var(--bg);z-index:40;padding:28px var(--pad);overflow:auto}
+  .panel{display:none;position:fixed;left:0;right:0;bottom:0;top:var(--bar-bottom,58px);background:var(--ink);color:var(--bg);z-index:40;padding:22px var(--pad) 110px;overflow:auto;overscroll-behavior:contain}
   .panel.open{display:block}
-  .panel .nav{display:flex;flex-direction:column;gap:10px;font-size:26px;font-family:var(--sans);text-transform:none;letter-spacing:-.01em}
-  .panel .lang{display:block;margin-top:28px;font-size:14px}
-  .panel .social{display:flex;margin-top:22px}
+  .panel .nav{display:flex;flex-direction:column;gap:0;font-size:17px;font-family:var(--sans);text-transform:none;letter-spacing:0;line-height:1.2}
+  .panel .nav li{border-bottom:1px solid rgba(216,212,205,.16)}
+  .panel .nav a{display:flex;align-items:baseline;gap:10px;padding:12px 0;min-height:44px;box-sizing:border-box}
+  .panel .nav sup{font-family:var(--mono);font-size:11px;vertical-align:baseline;opacity:.6;min-width:30px;margin:0}
+  .panel .nav li:last-child{border-bottom:0}
+  .panel .nav .nav-feat{padding-top:16px}
+  .panel .lang{display:block;margin-top:22px;font-size:13px}
+  .panel .social{display:flex;margin-top:18px}
   .panel .social a{border-color:var(--bg)}
 }
 @media (min-width:981px){.panel{display:none!important}}
+/* Logotipo en móvil: sin recortes y con «TXALAPARTA» alineado a la base */
+@media (max-width:980px){
+  .wordmark{display:flex;align-items:flex-end;gap:0;flex-wrap:nowrap;font-size:min(21vw,180px);line-height:.86;
+    padding:.08em var(--pad) .06em;overflow:visible;letter-spacing:-.05em}
+  .wordmark .u{width:.42em;height:.085em;margin:0 0 .02em .03em;vertical-align:initial;flex:none}
+  .wordmark small{font-size:max(11px,.105em);letter-spacing:.12em;vertical-align:initial;margin:0 0 .06em auto;line-height:1;align-self:flex-end}
+  .bar .brand-mini{opacity:0;pointer-events:none;font-size:13px}
+  .bar.stuck .brand-mini{opacity:1;pointer-events:auto}
+  .top{display:contents}
+  .bar{min-height:58px;box-sizing:border-box;position:sticky;top:0;z-index:30}
+  .plus{width:34px;height:34px}
+  .plus::before{height:4px}.plus::after{width:4px}
+}
 
 /* ── Estructura ───────────────────────────────────── */
 main{display:block}
