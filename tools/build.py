@@ -111,7 +111,7 @@ T = {
  "facts": [("2012","Nace Kimu"),("2016","Primer disco, «Kimu»"),("2","Txalapartas: madera y piedra"),("3","Continentes")],
  # 03
  "prop_h": "Propuesta artística",
- "spec": [("Músicos en escena", "2"),("Instrumentos","Txalaparta de madera y de piedra"),("Duración", "60–75 min"),("Idiomas","Euskera y castellano")],
+ "spec": [("Músicos en escena", "2"),("Instrumentos","Txalaparta de madera y de piedra"),("Duración", "60–75 min"),("Idiomas","Euskera, castellano, inglés y francés")],
  "instr": [
   ("v-wCQIxSptv14", "Txalaparta de madera", "Tablones de madera sobre caballetes, golpeados con makilas. Es la txalaparta clásica: potente, rítmica y festiva, la que llamaba a la gente cuando la sidra estaba lista.", "Txalaparta de madera tocada a dúo"),
   ("v-bU86T62306g", "Txalaparta de piedra", "Losas de piedra afinadas que suman notas al ritmo. Permite construir melodías y abre la txalaparta a repertorios nuevos y a diálogos con otros instrumentos.", "Txalaparta de piedra tocada en una iglesia"),
@@ -205,7 +205,7 @@ T = {
  "bio_alt": "Kimu Txalaparta zurezko txalaparta jotzen agertoki batean",
  "facts": [("2012","Kimu sortzen da"),("2016","Lehen diskoa, «Kimu»"),("2","Txalaparta: zura eta harria"),("3","Kontinente")],
  "prop_h": "Proposamen artistikoa",
- "spec": [("Musikariak agertokian", "2"),("Tresnak","Zurezko eta harrizko txalaparta"),("Iraupena", "60–75 min"),("Hizkuntzak","Euskara eta gaztelania")],
+ "spec": [("Musikariak agertokian", "2"),("Tresnak","Zurezko eta harrizko txalaparta"),("Iraupena", "60–75 min"),("Hizkuntzak","Euskara, gaztelania, ingelesa eta frantsesa")],
  "instr": [
   ("v-wCQIxSptv14", "Zurezko txalaparta", "Astoen gainean jarritako ohol luzeak, makilekin joak. Txalaparta klasikoa da: indartsua, erritmikoa eta jaiotsua, sagardoa prest zegoenean jendea deitzen zuena.", "Zurezko txalaparta binaka jotzen"),
   ("v-bU86T62306g", "Harrizko txalaparta", "Afinatutako harlauzak, erritmoari notak gehitzen dizkiotenak. Melodiak eraikitzeko aukera ematen du eta txalaparta errepertorio berrietara eta beste tresna batzuekiko elkarrizketara zabaltzen du.", "Harrizko txalaparta eliza batean jotzen"),
@@ -296,7 +296,7 @@ T = {
  "bio_alt": "Kimu Txalaparta playing the wooden txalaparta on stage",
  "facts": [("2012","Kimu is born"),("2016","First album, «Kimu»"),("2","Txalapartas: wood and stone"),("3","Continents")],
  "prop_h": "Artistic proposal",
- "spec": [("Musicians on stage", "2"),("Instruments","Wooden and stone txalaparta"),("Duration", "60–75 min"),("Languages","Basque and Spanish")],
+ "spec": [("Musicians on stage", "2"),("Instruments","Wooden and stone txalaparta"),("Duration", "60–75 min"),("Languages","Basque, Spanish, English and French")],
  "instr": [
   ("v-wCQIxSptv14", "Wooden txalaparta", "Wooden planks set on trestles, struck with makilak (sticks). This is the classic txalaparta: powerful, rhythmic and festive, the one that used to call people together when the cider was ready.", "Wooden txalaparta played by two musicians"),
   ("v-bU86T62306g", "Stone txalaparta", "Tuned stone slabs that add notes to the rhythm. It makes it possible to build melodies and opens the txalaparta up to new repertoires and dialogues with other instruments.", "Stone txalaparta played in a church"),
@@ -387,7 +387,7 @@ T = {
  "bio_alt": "Kimu Txalaparta jouant la txalaparta en bois sur scène",
  "facts": [("2012","Naissance de Kimu"),("2016","Premier disque, « Kimu »"),("2","Txalapartas : bois et pierre"),("3","Continents")],
  "prop_h": "Proposition artistique",
- "spec": [("Musiciens sur scène", "2"),("Instruments","Txalaparta en bois et en pierre"),("Durée", "60–75 min"),("Langues","Basque et espagnol")],
+ "spec": [("Musiciens sur scène", "2"),("Instruments","Txalaparta en bois et en pierre"),("Durée", "60–75 min"),("Langues","Basque, espagnol, anglais et français")],
  "instr": [
   ("v-wCQIxSptv14", "Txalaparta en bois", "Des planches de bois posées sur des tréteaux, frappées avec des makilak (bâtons). C'est la txalaparta classique : puissante, rythmique et festive, celle qui appelait les gens quand le cidre était prêt.", "Txalaparta en bois jouée à deux"),
   ("v-bU86T62306g", "Txalaparta en pierre", "Des dalles de pierre accordées qui ajoutent des notes au rythme. Elle permet de construire des mélodies et ouvre la txalaparta à de nouveaux répertoires et à des dialogues avec d'autres instruments.", "Txalaparta en pierre jouée dans une église"),
