@@ -1063,7 +1063,8 @@ def main():
                       f'{alt_links}<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{paths["es"]}"/></url>')
     sm.append("</urlset>")
     write("/sitemap.xml", "\n".join(sm))
-    write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+    write("/robots.txt", f"User-agent: *\nAllow: /\n\n# Robots que solo copian contenido (entrenamiento masivo o reventa de datos) y no traen visitas.\n# Los buscadores y los buscadores con IA siguen permitidos arriba.\nUser-agent: CCBot\nUser-agent: Bytespider\nUser-agent: Diffbot\nUser-agent: ImagesiftBot\nUser-agent: Omgilibot\nUser-agent: omgili\nUser-agent: Timpibot\nUser-agent: magpie-crawler\nUser-agent: Scrapy\nUser-agent: img2dataset\nUser-agent: cohere-training-data-crawler\nUser-agent: Kangaroo Bot\nUser-agent: FriendlyCrawler\nUser-agent: ICC-Crawler\nUser-agent: Webzio-Extended\nUser-agent: Sidetrade indexer bot\nUser-agent: DataForSeoBot\nDisallow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+    write("/.well-known/security.txt", "Contact: mailto:ignacio@musubigara.org\nExpires: 2027-12-31T23:00:00.000Z\nPreferred-Languages: es, eu, en\nCanonical: https://kimutxalaparta.org/.well-known/security.txt\n")
     # llms.txt
     llms = f'''# Kimu Txalaparta
 
