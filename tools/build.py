@@ -59,6 +59,7 @@ T = {
  "title": "Kimu Txalaparta · Txalaparta Euskadi | Conciertos",
  "desc": "Kimu Txalaparta: txalaparta Euskadi, inmersión txalaparta y conciertos para instituciones y festivales. Contratación: Musubigara®.",
  "keywords": "txalaparta, txalaparta Euskadi, inmersión txalaparta, inmersión cultural txalaparta, turismo sostenible Euskadi, cultura vasca, Kimu Txalaparta, conciertos de txalaparta",
+ "h1": "Kimu Txalaparta — Txalaparta Euskadi e inmersión txalaparta",
  "skip": "Saltar al contenido",
  "nav": [("kimu","Kimu"),("biografia","Biografía"),("propuesta","Propuesta"),("multimedia","Multimedia"),("colaboraciones","Colaboraciones"),("contacto","Contacto")],
  "menu_open": "Abrir menú", "menu_close": "Cerrar menú", "lang_label": "Idioma",
@@ -574,7 +575,7 @@ def home(lang):
     out = [head(t, t["title"], t["desc"], t["path"], home_paths, jsonld(t)), "<body>", topbar(t, "", home_paths, t["path"]), '<main id="main">']
     # Portada
     out.append(f'''<section class="hero" aria-label="Kimu Txalaparta">
-<h1 class="vh">Kimu Txalaparta</h1>
+<h1 class="vh">{e(t.get("h1", "Kimu Txalaparta"))}</h1>
 <div class="hero-fold">
 <div class="grid hero-land">
 <p class="box hero-box reveal">{t["hero_box"]}</p>
